@@ -6,7 +6,7 @@ Finds Spanish public grants and subsidies (BOE open data and the National Grants
 
 - Spec-driven: `docs/spec.md` (what and why) → `docs/plan.md` (small tasks) → one branch and one pull request per task. A human reviews and merges every pull request.
 - Tests for the logic; evals for the quality of the LLM output, run in CI.
-- Everything in the repository is written in English.
+- The README is in Spanish, for the people who will use the radar. Everything else in the repository is written in English.
 - `NEXT.md` holds the next concrete step. `JOURNAL.md` gets one line per working session.
 - Never commit secrets: API keys live in `.env`, which git ignores.
 

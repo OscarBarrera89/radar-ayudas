@@ -1,13 +1,17 @@
 # Radar de ayudas
 
-Ask in plain language which Spanish public grants you can apply for, and get an answer with links to the official source.
+Pregunta con tus palabras qué ayudas y subvenciones públicas puedes pedir, y recibe una respuesta con enlaces a la fuente oficial.
 
-> "I run a hair salon in Seville. What can I apply for?"
+> «Tengo una peluquería en Sevilla. ¿Qué puedo pedir?»
 
-**Status:** just started. There is no working code yet.
+**Estado:** recién empezado. Todavía no hay código que funcione.
 
-The first version covers freelancers and small businesses in Andalusia, using open data from the National Grants Database (BDNS).
+La primera versión es para autónomos y pequeñas empresas de Andalucía. Usa los datos públicos de la Base de Datos Nacional de Subvenciones (BDNS).
 
-## Planned stack
+## Tecnología prevista
 
-TypeScript, NestJS, PostgreSQL with pgvector, the Claude API, Docker and AWS.
+TypeScript, NestJS, PostgreSQL con pgvector, la API de Claude, Docker y AWS.
+
+## Documentación
+
+En inglés: [especificación](docs/spec.md) y [plan de trabajo](docs/plan.md).
