@@ -12,3 +12,4 @@ ESTADO.md
 node_modules/
 dist/
 coverage/
+demo/

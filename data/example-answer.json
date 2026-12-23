@@ -1,0 +1,17 @@
+{
+  "question": "Tengo 29 años y acabo de darme de alta como autónoma en Sevilla. ¿Qué puedo pedir?",
+  "grantId": "950447",
+  "name": "Ayuda de la Junta de Andalucía para empezar como autónomo",
+  "amount": "5.000 €",
+  "amountNote": "Por ser mujer menor de 35 años. Serían 5.500 € si trabajas en un municipio de menos de 10.000 habitantes.",
+  "deadline": "Del 3 de mayo al 30 de junio de 2027",
+  "deadlineNote": "Puede cerrarse antes si se acaba el dinero.",
+  "requirements": [
+    "Estar de alta como autónoma cuando la pidas.",
+    "Tener la cuota reducida de autónomos (la «tarifa plana»).",
+    "Trabajar en Andalucía.",
+    "Tener un plan de viabilidad que prevea beneficios todos los años.",
+    "Seguir de alta 12 meses seguidos desde que la pides."
+  ],
+  "documentId": 1580726
+}
