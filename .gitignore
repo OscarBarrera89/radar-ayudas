@@ -1,0 +1,14 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# private, never in the repository
+CLAUDE.local.md
+.rsc/
+ESTADO.md
+
+# build
+node_modules/
+dist/
+coverage/
