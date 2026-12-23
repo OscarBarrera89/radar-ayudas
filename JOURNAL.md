@@ -1,3 +1,3 @@
-# Journal
+# Diario
 
-- **2026-12-23**: First session. Decided who it is for and where to start (freelancers and small businesses in Andalusia). Checked that both data sources work. Wrote the spec and the plan.
+- **2026-12-23**: Primera sesión. Decidimos para quién es y por dónde empezar: autónomos y pequeñas empresas de Andalucía. Comprobamos las dos fuentes y escribimos la especificación y el plan. Descargamos 20 ayudas reales y las enseñamos en una página, con un ejemplo de respuesta.

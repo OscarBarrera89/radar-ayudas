@@ -1,4 +1,4 @@
-# Next step
+# Siguiente paso
 
-1. **Review and merge the first pull request** (10 min): the spec and the plan.
-2. **Task 2 (M, 1 h): download 20 real grants from BDNS and save them.** The endpoints and filters are in `docs/spec.md`.
+1. **Revisar y fusionar el PR de la tarea 2** (10 min). Para ver la página: `npm run page` y abrir `demo/index.html`.
+2. **Tarea 3 (M, 1 h): que Claude lea los PDF de las 20 ayudas** y saque importe, plazo, requisitos y zona. Hace falta una clave de la API de Claude en `.env`.

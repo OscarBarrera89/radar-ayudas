@@ -1,71 +1,79 @@
-# Spec: Radar de ayudas
+# Especificación: Radar de ayudas
 
-Status: draft, waiting for review · 2026-12-23
+Actualizada el 2026-12-23.
 
-## Problem
+## Problema
 
-Spain publishes thousands of public grants every year. The texts are long and hard to read, so people miss money they could apply for.
+España publica miles de ayudas públicas cada año. Los textos son largos y difíciles, así que mucha gente pierde dinero que podría pedir.
 
-## What it does
+## Qué hace
 
-You ask a question in plain language:
+Preguntas con tus palabras:
 
-> "I run a hair salon in Seville. What can I apply for?"
+> «Tengo una peluquería en Sevilla. ¿Qué puedo pedir?»
 
-The radar answers with the grants that fit. For each one it gives the amount, the deadline, who can apply, the region, and a link to the official source.
+El radar responde con las ayudas que encajan. De cada una dice el importe, el plazo, quién puede pedirla, la zona y el enlace a la fuente oficial.
 
-## Who it is for
+## Para quién es
 
-Everyone: freelancers and small businesses, individuals, and non-profits. We start with **freelancers and small businesses**, and check the answers for them first.
+Para todos: autónomos y pequeñas empresas, particulares y asociaciones. Empezamos por **autónomos y pequeñas empresas**, y comprobamos primero sus respuestas.
 
-## First version
+## Primera versión
 
-In scope:
+Incluye:
 
-- Grants registered in 2026 for freelancers and small businesses in **Andalusia**, plus those from the national government.
-- One question, one answer, with citations.
-- A very simple web page. It can be ugly.
+- Ayudas registradas en 2026 para autónomos y pequeñas empresas de **Andalucía**, más las del Estado.
+- Una pregunta, una respuesta, con enlaces a la fuente.
+- Una página web muy sencilla. Puede ser fea.
 
-Later:
+Más adelante:
 
-- The rest of Spain, individuals and non-profits.
-- A list with filters, and email alerts.
-- An MCP server, so AI assistants can use the radar.
+- El resto de España, particulares y asociaciones.
+- Una lista con filtros y avisos por correo.
+- Un servidor MCP, para que otros asistentes de IA puedan usar el radar.
 
-Out of scope: filling in or sending applications, and legal advice.
+No incluye: rellenar o enviar solicitudes, ni dar asesoramiento legal.
 
-## Rules for the answers
+## Reglas de las respuestas
 
-1. Every fact about a grant links to its official source.
-2. If the radar does not find a grant that fits, it says so. It never makes one up.
-3. If a fact is missing from the source, the answer says it is missing.
-4. Closed grants are never presented as open.
-5. Grants given directly to a named organisation are not offered as something anyone can apply for.
+1. Cada dato de una ayuda enlaza con su fuente oficial.
+2. Si no encuentra ninguna ayuda que encaje, lo dice. Nunca se la inventa.
+3. Si falta un dato en la fuente, la respuesta dice que falta.
+4. Una ayuda cerrada nunca se presenta como abierta.
+5. Si el dinero ya tiene destinatario, no se ofrece como algo que se pueda pedir.
 
-## Data sources (checked on 2026-12-23)
+## Fuentes de datos (comprobadas el 2026-12-23)
 
-**National Grants Database (BDNS)**: main source. Public JSON API, no key needed.
+**Base de Datos Nacional de Subvenciones (BDNS)**: la principal. API pública en JSON, sin clave.
 
-- Base URL: `https://www.infosubvenciones.es/bdnstrans/api`
-- `/convocatorias/busqueda` searches; `/convocatorias?numConv=` returns one grant.
-- Filters that work: `regiones` (Andalusia is 63, its provinces are 64-71), `tiposBeneficiario` (3 is small businesses and freelancers), `tipoAdministracion` (`C` is national), `fechaDesde` and `fechaHasta`.
-- Unknown parameters are ignored without an error, so a typo returns unfiltered results.
+- Dirección: `https://www.infosubvenciones.es/bdnstrans/api`
+- `/convocatorias/busqueda` busca. `/convocatorias?numConv=` devuelve una ayuda. `/convocatorias/documentos?idDocumento=` descarga un documento.
+- Filtros que funcionan: `regiones` (Andalucía es 63; sus provincias, de 64 a 71), `tiposBeneficiario` (3 es pymes y autónomos), `tipoAdministracion` (`C` es el Estado), `fechaDesde` y `fechaHasta`.
+- Si un parámetro está mal escrito, lo ignora sin avisar y devuelve resultados sin filtrar.
+- Si las peticiones van muy seguidas, responde con un error 429. No hemos encontrado el límite publicado. Vamos de una en una y con pausa.
 
-**Official State Gazette (BOE)**: second source, for later. `https://www.boe.es/datosabiertos/api/boe/sumario/{YYYYMMDD}` returns the daily summary as JSON.
+**Boletín Oficial del Estado (BOE)**: la segunda, para más adelante. `https://www.boe.es/datosabiertos/api/boe/sumario/{AAAAMMDD}` devuelve el sumario del día en JSON.
 
-### What the data looks like
+### Cómo son los datos
 
-- Size: 1,030 grants for Andalusia and its provinces, and 481 from the national government (small businesses and freelancers, 2026 so far). The two groups may overlap.
-- In the 50 most recent for Andalusia, all have documents attached. 43 have an end date; the other 7 describe the deadline only as text. This is where the LLM helps.
-- 27 of those 50 are marked as direct awards ("concesión directa"). Some may still accept applications, so we must check before excluding them.
+- Cantidad: 1.030 ayudas de Andalucía y sus provincias, y 481 del Estado (pymes y autónomos, 2026 hasta hoy). Los dos grupos pueden solaparse.
+- Muchas ayudas son **nominativas**: ya tienen destinatario, aunque figuren con el plazo abierto. No hay un campo que lo diga. Ahora las quitamos por el título, y alguna se escapa.
+- El tipo «concesión directa» no sirve para descartar: la ayuda de la Junta para nuevos autónomos lo es, y se puede pedir.
+- Muchos títulos no dicen nada, como «Línea 4.c)». Para saber de qué van hay que leer las bases o el PDF. Ahí es donde aporta la IA.
+- El importe por persona no viene en la ficha, solo el presupuesto total. En el ejemplo que hemos mirado, está en el PDF.
 
-### Open points
+### Condiciones de uso de la BDNS
 
-- Read the legal notice on reusing BDNS data before publishing anything.
-- Find out the API rate limits. Until then, make few requests and store the results.
+Su [aviso legal](https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal) permite reutilizar los datos, también con fines comerciales. Entre las condiciones:
 
-## Done when
+- Citar la fuente: «Origen de los datos: Intervención General de la Administración del Estado».
+- Indicar la fecha de actualización, si figura en el original.
+- No cambiar el sentido de la información.
+- No dar a entender que la Administración participa o apoya el proyecto.
+- Los datos personales tienen límites propios. No usamos los datos de quienes reciben las ayudas.
 
-- The hair salon question gets a useful answer with working official links.
-- A set of 20 test questions with known answers runs in CI, and we publish the score.
-- Someone can start the project by following the README.
+## Estará terminada cuando
+
+- La pregunta de la peluquería reciba una respuesta útil, con enlaces oficiales que funcionen.
+- Haya 20 preguntas de prueba con respuesta conocida, se comprueben solas en cada cambio y publiquemos la nota.
+- Cualquiera pueda arrancar el proyecto siguiendo el README.
