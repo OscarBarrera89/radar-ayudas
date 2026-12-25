@@ -7,6 +7,11 @@ const API = 'https://www.infosubvenciones.es/bdnstrans/api';
 export const ANDALUSIA = '63,64,65,66,67,68,69,70,71';
 /** Beneficiary type in BDNS: small businesses and freelancers. */
 export const SMALL_BUSINESS = '3';
+/** Beneficiary type in BDNS: people without a business. */
+export const INDIVIDUALS = '1';
+/** Policy areas in BDNS (`finalidad`). */
+export const HOUSING = '8';
+export const EDUCATION = '10';
 /** Administration type in BDNS: national government. */
 export const NATIONAL = 'C';
 

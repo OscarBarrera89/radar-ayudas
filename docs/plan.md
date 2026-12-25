@@ -8,25 +8,27 @@ Objetivo: una primera versión que funcione de punta a punta en unas dos semanas
 
 - [x] 1. (S) Crear el repositorio público con el README y estos documentos.
 - [x] 2. (M) Descargar 20 ayudas reales de la BDNS, guardarlas y enseñarlas en una página.
-- [ ] 3. (M) Sacar con Claude el importe, el plazo, quién puede pedirla y la zona, leyendo los PDF.
-- [ ] 4. (M) Hacer una pregunta y recibir una respuesta con enlaces oficiales, usando esas 20 ayudas.
+- [x] 3. (M) Elegir tema, con ayudas de todo tipo para Alcalá de Guadaíra.
+- [ ] 4. (M) Que Claude lea los documentos oficiales y los resuma como las ayudas explicadas a mano.
+- [ ] 5. (M) Hacer una pregunta dentro de un tema y recibir una respuesta con enlaces oficiales.
 
 ## Etapa 2: una aplicación de verdad
 
-- [ ] 5. (L) Proyecto NestJS con arquitectura hexagonal; pasar ahí el código de la etapa 1, con pruebas.
-- [ ] 6. (M) PostgreSQL con pgvector en Docker; guardar las ayudas.
-- [ ] 7. (L) Cargar todas las ayudas de Andalucía y del Estado, con sus PDF.
-- [ ] 8. (M) Buscar por significado y por filtros (zona, plazo, quién puede pedirla).
-- [ ] 9. (M) Página web para hacer preguntas.
+- [ ] 6. (L) Proyecto NestJS con arquitectura hexagonal; pasar ahí el código de la etapa 1, con pruebas.
+- [ ] 7. (M) PostgreSQL con pgvector en Docker; guardar las ayudas.
+- [ ] 8. (L) Cargar todas las ayudas que sirven en Alcalá, con sus PDF.
+- [ ] 9. (M) Leer solas las novedades de VIVE Alcalá y de la Junta.
+- [ ] 10. (M) Buscar por significado y por filtros (tema, plazo, quién puede pedirla).
+- [ ] 11. (M) Página web para hacer preguntas.
 
 ## Etapa 3: demostrar que funciona
 
-- [ ] 10. (M) 20 preguntas de prueba con respuesta conocida.
-- [ ] 11. (M) Pasar las pruebas y las evaluaciones en cada cambio (CI).
-- [ ] 12. (S) Medir los tokens y el coste de cada pregunta.
+- [ ] 12. (M) 20 preguntas de prueba con respuesta conocida.
+- [ ] 13. (M) Pasar las pruebas y las evaluaciones en cada cambio (CI).
+- [ ] 14. (S) Medir los tokens y el coste de cada pregunta.
 
 ## Más adelante
 
 - Publicar en AWS.
 - Servidor MCP.
-- Resto de España, particulares, asociaciones, filtros, avisos por correo y BOE.
+- Más municipios, avisos por correo y BOE.

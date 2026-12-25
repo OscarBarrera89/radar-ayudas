@@ -1,35 +1,38 @@
 # Especificación: Radar de ayudas
 
-Actualizada el 2026-12-23.
+Actualizada el 2026-12-25.
 
 ## Problema
 
-España publica miles de ayudas públicas cada año. Los textos son largos y difíciles, así que mucha gente pierde dinero que podría pedir.
+Hay muchas ayudas públicas, y cada una está en un sitio distinto. Los textos son largos y difíciles, así que mucha gente pierde algo que podría pedir.
 
 ## Qué hace
 
-Preguntas con tus palabras:
+1. Eliges un tema: vivienda, estudios, transporte, mayores, o autónomos y empresas. También puedes verlo todo.
+2. Preguntas con tus palabras: «Tengo 29 años y busco piso de alquiler. ¿Qué puedo pedir?»
+3. El radar responde con lo que encaja: qué te dan, el plazo, quién puede pedirlo, cómo se pide y el enlace a la fuente oficial.
 
-> «Tengo una peluquería en Sevilla. ¿Qué puedo pedir?»
+**Ayuda** no es solo dinero. También cuentan los pisos protegidos, las tarjetas y los descuentos.
 
-El radar responde con las ayudas que encajan. De cada una dice el importe, el plazo, quién puede pedirla, la zona y el enlace a la fuente oficial.
+Elegir tema hace que la IA lea menos textos. Así acierta más, y cada pregunta sale más barata y rápida.
 
 ## Para quién es
 
-Para todos: autónomos y pequeñas empresas, particulares y asociaciones. Empezamos por **autónomos y pequeñas empresas**, y comprobamos primero sus respuestas.
+Para cualquier persona, y también para autónomos y pequeñas empresas.
 
 ## Primera versión
 
 Incluye:
 
-- Ayudas registradas en 2026 para autónomos y pequeñas empresas de **Andalucía**, más las del Estado.
+- Un municipio de prueba: **Alcalá de Guadaíra** (Sevilla). Entra lo que ofrecen el Ayuntamiento, la Diputación, la Junta y el Estado a quien vive allí.
+- Los cinco temas, empezando por vivienda.
 - Una pregunta, una respuesta, con enlaces a la fuente.
 - Una página web muy sencilla. Puede ser fea.
 
 Más adelante:
 
-- El resto de España, particulares y asociaciones.
-- Una lista con filtros y avisos por correo.
+- Más municipios.
+- Avisos por correo cuando salga algo nuevo.
 - Un servidor MCP, para que otros asistentes de IA puedan usar el radar.
 
 No incluye: rellenar o enviar solicitudes, ni dar asesoramiento legal.
@@ -41,18 +44,21 @@ No incluye: rellenar o enviar solicitudes, ni dar asesoramiento legal.
 3. Si falta un dato en la fuente, la respuesta dice que falta.
 4. Una ayuda cerrada nunca se presenta como abierta.
 5. Si el dinero ya tiene destinatario, no se ofrece como algo que se pueda pedir.
+6. Si no se conoce la fecha de cierre, lo dice. No da por abierta una ayuda sin saberlo.
 
-## Fuentes de datos (comprobadas el 2026-12-23)
+## Fuentes de datos
 
-**Base de Datos Nacional de Subvenciones (BDNS)**: la principal. API pública en JSON, sin clave.
+**Webs oficiales de cada administración**: la Junta y VIVE Alcalá, la empresa municipal de vivienda. Los pisos protegidos no están en la base de datos de subvenciones, y las tarjetas tampoco las hemos encontrado ahí. Por ahora se resumen a mano en `data/aids.json`, con su fuente y la fecha en que se comprobaron. Cada web es distinta, y la de VIVE Alcalá no tiene canal de noticias automático (RSS).
+
+**Base de Datos Nacional de Subvenciones (BDNS)**: para subvenciones y becas. API pública en JSON, sin clave.
 
 - Dirección: `https://www.infosubvenciones.es/bdnstrans/api`
 - `/convocatorias/busqueda` busca. `/convocatorias?numConv=` devuelve una ayuda. `/convocatorias/documentos?idDocumento=` descarga un documento.
-- Filtros que funcionan: `regiones` (Andalucía es 63; sus provincias, de 64 a 71), `tiposBeneficiario` (3 es pymes y autónomos), `tipoAdministracion` (`C` es el Estado), `fechaDesde` y `fechaHasta`.
+- Filtros que funcionan: `regiones` (Andalucía es 63; sus provincias, de 64 a 71), `tiposBeneficiario` (1 es personas sin negocio; 3, pymes y autónomos), `finalidad` (8 es vivienda; 10, educación), `tipoAdministracion` (`C` es el Estado), `fechaDesde` y `fechaHasta`.
 - Si un parámetro está mal escrito, lo ignora sin avisar y devuelve resultados sin filtrar.
 - Si las peticiones van muy seguidas, responde con un error 429. No hemos encontrado el límite publicado. Vamos de una en una y con pausa.
 
-**Boletín Oficial del Estado (BOE)**: la segunda, para más adelante. `https://www.boe.es/datosabiertos/api/boe/sumario/{AAAAMMDD}` devuelve el sumario del día en JSON.
+**Boletín Oficial del Estado (BOE)**: para más adelante. `https://www.boe.es/datosabiertos/api/boe/sumario/{AAAAMMDD}` devuelve el sumario del día en JSON.
 
 ### Cómo son los datos
 
@@ -74,6 +80,6 @@ Su [aviso legal](https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal) per
 
 ## Estará terminada cuando
 
-- La pregunta de la peluquería reciba una respuesta útil, con enlaces oficiales que funcionen.
+- Una pregunta sobre vivienda en Alcalá reciba una respuesta útil, con enlaces oficiales que funcionen.
 - Haya 20 preguntas de prueba con respuesta conocida, se comprueben solas en cada cambio y publiquemos la nota.
 - Cualquiera pueda arrancar el proyecto siguiendo el README.

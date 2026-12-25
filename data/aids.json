@@ -1,0 +1,241 @@
+[
+  {
+    "id": "vpo-alquiler-zacatin",
+    "topics": [
+      "vivienda"
+    ],
+    "title": "84 pisos protegidos en alquiler en Alcalá de Guadaíra",
+    "gives": "Piso de dos dormitorios por 350 € al mes",
+    "givesNote": "En la Cornisa del Zacatín, con garaje y trastero. Están en obras.",
+    "requirements": [
+      "Ser mayor de edad o estar emancipado.",
+      "No tener una vivienda en propiedad, salvo excepciones.",
+      "Tener vínculo con Alcalá: empadronamiento, trabajo o familia.",
+      "Cumplir los límites de ingresos. Las condiciones exactas de estos pisos aún no están publicadas."
+    ],
+    "how": "Apúntate en el Registro Municipal de Demandantes de Vivienda Protegida, por la sede electrónica del Ayuntamiento o con cita. VIVE Alcalá ayuda en el 854 52 62 32.",
+    "closes": "2026-12-31",
+    "deadlineNote": "Es la fecha máxima garantizada para pedir la inscripción. Las listas saldrán en 2027.",
+    "sources": [
+      {
+        "name": "Nota de VIVE Alcalá",
+        "url": "https://vivealcaladeguadaira.es/actualidad/publicados-los-listados-definitivos-de-admitidos-en-el-sorteo-de-las-107-viviendas-protegidas-en-venta-de-mar-mediterraneo/"
+      },
+      {
+        "name": "Cómo apuntarse",
+        "url": "https://vivealcaladeguadaira.es/demandante-de-vivienda/"
+      }
+    ],
+    "checkedAt": "2026-12-25"
+  },
+  {
+    "id": "vpo-venta-mar-mediterraneo",
+    "topics": [
+      "vivienda"
+    ],
+    "title": "107 pisos protegidos en venta en Alcalá de Guadaíra",
+    "gives": "Piso de dos dormitorios por 115.000 €",
+    "givesNote": "En la avenida Mar Mediterráneo.",
+    "requirements": [
+      "Estar en las listas definitivas. Había que pedir la inscripción en el registro antes del 31 de julio de 2026."
+    ],
+    "how": "El sorteo es el 29 de diciembre de 2026 a las 17:00, en el Auditorio Riberas del Guadaíra. Si estás en las listas, mira otra vez tu número: ha podido cambiar.",
+    "closes": "2026-07-31",
+    "sources": [
+      {
+        "name": "Aviso del sorteo",
+        "url": "https://vivealcaladeguadaira.es/actualidad/alcala-celebrara-el-29-de-diciembre-el-sorteo-de-las-107-viviendas-protegidas-de-avenida-mar-mediterraneo/"
+      },
+      {
+        "name": "Los pisos",
+        "url": "https://vivealcaladeguadaira.es/promociones/mar-mediterraneo/"
+      }
+    ],
+    "checkedAt": "2026-12-25"
+  },
+  {
+    "id": "alquiler-vulnerables",
+    "topics": [
+      "vivienda"
+    ],
+    "title": "Ayuda de la Junta para pagar el alquiler en situaciones difíciles",
+    "gives": "Hasta 500 € al mes, 6.000 € como máximo",
+    "givesNote": "Si alquilas una habitación, hasta 200 € al mes y 2.400 € como máximo. Cubre el alquiler de 2026.",
+    "requirements": [
+      "Estar en uno de estos casos: familia con un solo progenitor, desahucio, violencia de género o sexual, trata, infravivienda, personas sin hogar u otra situación de especial vulnerabilidad.",
+      "Que el alquiler no pase de 1.000 € al mes, o de 600 € si es una habitación.",
+      "Hay más requisitos en el documento oficial."
+    ],
+    "how": "Por internet o en persona, solo dentro del plazo. Lo que llegue antes no se admite.",
+    "opens": "2027-01-25",
+    "closes": "2027-02-05",
+    "deadlineNote": "Empieza a las 9:00. Puede cerrarse antes si se acaba el dinero.",
+    "sources": [
+      {
+        "name": "Ficha oficial",
+        "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949172"
+      },
+      {
+        "name": "Documento oficial (PDF)",
+        "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1582994"
+      }
+    ],
+    "checkedAt": "2026-12-25",
+    "bdnsId": "949172"
+  },
+  {
+    "id": "bono-alquiler-joven",
+    "topics": [
+      "vivienda"
+    ],
+    "title": "Bono Alquiler Joven de Andalucía",
+    "gives": "Ahora mismo no se puede pedir",
+    "givesNote": "El plazo se cerró al llegar a 15.000 solicitudes. No hemos encontrado una convocatoria nueva.",
+    "requirements": [],
+    "how": "Cuando está abierto, se pide por internet a la Junta de Andalucía. Mira la página oficial de vez en cuando por si sale otra convocatoria.",
+    "closes": "2026-06-22",
+    "sources": [
+      {
+        "name": "Página oficial",
+        "url": "https://www.juntadeandalucia.es/organismos/viviendajuventudyordenaciondelterritorio/areas/vivienda-rehabilitacion/fomento-alquiler/bono-alquiler-joven/paginas/convocatoria-2025.html"
+      }
+    ],
+    "checkedAt": "2026-12-25"
+  },
+  {
+    "id": "beca-6000",
+    "topics": [
+      "estudios"
+    ],
+    "title": "Beca 6000, para Bachillerato y Grado Medio",
+    "gives": "6.000 € por curso",
+    "givesNote": "Se descuenta lo que recibas de la beca general del Ministerio. Se paga al terminar el curso.",
+    "requirements": [
+      "Estudiar Bachillerato o un ciclo de Grado Medio en Andalucía, presencial y con el curso completo.",
+      "Haber pedido la beca general del Ministerio para este curso.",
+      "Que toda la familia esté empadronada en Andalucía.",
+      "No trabajar ni estar apuntado al paro como demandante de empleo.",
+      "No superar la renta familiar: por ejemplo, 7.306,50 € si sois cuatro."
+    ],
+    "how": "Por internet, en la Secretaría Virtual de los centros educativos de la Junta.",
+    "deadlineNote": "Un mes desde que se publique el anuncio en el boletín de la Junta (BOJA). Mira la fecha en la ficha oficial.",
+    "sources": [
+      {
+        "name": "Ficha oficial",
+        "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949078"
+      },
+      {
+        "name": "Documento oficial (PDF)",
+        "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577325"
+      }
+    ],
+    "checkedAt": "2026-12-25",
+    "bdnsId": "949078"
+  },
+  {
+    "id": "beca-adriano",
+    "topics": [
+      "estudios"
+    ],
+    "title": "Beca Adriano, si no llegaste a la nota de la beca general",
+    "gives": "1.700 € por curso",
+    "givesNote": "No se puede juntar con la beca general del Ministerio.",
+    "requirements": [
+      "Estudiar en Andalucía una de las enseñanzas no universitarias que incluye la beca.",
+      "No estar en primer curso.",
+      "Cumplir la renta de la beca general, pero no la nota o las asignaturas aprobadas que pide.",
+      "No superar la renta familiar: por ejemplo, 22.107 € si sois cuatro."
+    ],
+    "how": "Sigue los pasos del documento oficial.",
+    "deadlineNote": "Un mes desde que se publique el anuncio en el boletín de la Junta (BOJA). Mira la fecha en la ficha oficial.",
+    "sources": [
+      {
+        "name": "Ficha oficial",
+        "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949028"
+      },
+      {
+        "name": "Documento oficial (PDF)",
+        "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1577209"
+      }
+    ],
+    "checkedAt": "2026-12-25",
+    "bdnsId": "949028"
+  },
+  {
+    "id": "tarjeta-joven-transporte",
+    "topics": [
+      "transporte"
+    ],
+    "title": "Tarjeta Joven de Transporte",
+    "gives": "20 % menos en cada viaje",
+    "givesNote": "Se suma al ahorro de la tarjeta normal del consorcio, de un 30 % de media. Las familias numerosas tienen más descuento.",
+    "requirements": [
+      "Tener menos de 30 años.",
+      "Vivir en Andalucía."
+    ],
+    "how": "Pídela en la web del Consorcio de Transporte del Área de Sevilla o en su oficina, con DNI o NIE y una foto.",
+    "always": true,
+    "sources": [
+      {
+        "name": "Página oficial",
+        "url": "https://juntadeandalucia.es/organismos/fomentoymovilidad/areas/servicios-transporte/transporte-publico/paginas/solicitud-tarjeta-joven-transporte.html"
+      }
+    ],
+    "checkedAt": "2026-12-25"
+  },
+  {
+    "id": "tarjeta-sesentaycinco",
+    "topics": [
+      "mayores",
+      "transporte"
+    ],
+    "title": "Tarjeta Andalucía Junta sesentaycinco",
+    "gives": "Tarjeta gratis con descuentos",
+    "givesNote": "En transporte, ópticas y audífonos, además de comedor y orientación jurídica gratuita. Con ingresos bajos hay una modalidad Oro.",
+    "requirements": [
+      "Tener más de 65 años.",
+      "Vivir en Andalucía."
+    ],
+    "how": "Por internet o por correo. Teléfono gratuito: 900 200 165.",
+    "always": true,
+    "sources": [
+      {
+        "name": "Página oficial",
+        "url": "https://juntadeandalucia.es/temas/familias-igualdad/mayores/ayudas.html"
+      }
+    ],
+    "checkedAt": "2026-12-25"
+  },
+  {
+    "id": "inicio-autonomos",
+    "topics": [
+      "autonomos"
+    ],
+    "title": "Ayuda de la Junta para empezar como autónomo",
+    "gives": "Entre 3.800 € y 5.500 €",
+    "givesNote": "5.000 € para mujeres menores de 35 años y hombres menores de 30. 3.800 € para el resto. Es más si trabajas en un municipio de menos de 10.000 habitantes.",
+    "requirements": [
+      "Estar de alta como autónomo cuando la pidas.",
+      "Tener la cuota reducida de autónomos (la «tarifa plana»).",
+      "Trabajar en Andalucía.",
+      "Tener un plan de viabilidad que prevea beneficios todos los años.",
+      "Seguir de alta 12 meses seguidos desde que la pides."
+    ],
+    "how": "Por internet, en la sede electrónica de la Junta.",
+    "opens": "2027-05-03",
+    "closes": "2027-06-30",
+    "deadlineNote": "Puede cerrarse antes si se acaba el dinero.",
+    "sources": [
+      {
+        "name": "Ficha oficial",
+        "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950447"
+      },
+      {
+        "name": "Documento oficial (PDF)",
+        "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento=1580726"
+      }
+    ],
+    "checkedAt": "2026-12-23",
+    "bdnsId": "950447"
+  }
+]

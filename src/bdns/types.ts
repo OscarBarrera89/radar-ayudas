@@ -1,7 +1,11 @@
+import type { TopicId } from '../aids/types.ts';
+
 /** One row of the BDNS search results. */
 export interface GrantSummary {
   numeroConvocatoria: string;
   descripcion: string;
+  nivel1: string;
+  nivel2: string;
 }
 
 interface Described {
@@ -34,5 +38,5 @@ export interface BdnsGrant {
 export interface GrantsFile {
   source: string;
   downloadedAt: string;
-  grants: BdnsGrant[];
+  grants: (BdnsGrant & { topic: TopicId })[];
 }
