@@ -1,32 +1,32 @@
-# Plan: first version
+# Plan: primera versión
 
-One task, one branch, one pull request. Sizes: S = 20 min, M = 1 h, L = 2 h.
+Una tarea, una rama, un pull request. Tamaños: S = 20 min, M = 1 h, L = 2 h.
 
-Goal: a first version that works end to end in about two weeks of spare moments.
+Objetivo: una primera versión que funcione de punta a punta en unas dos semanas de ratos sueltos.
 
-## Stage 1: something that works
+## Etapa 1: algo que funcione
 
-- [x] 1. (S) Create the public repository with the README and these documents.
-- [ ] 2. (M) Script that downloads 20 real grants from BDNS and saves them.
-- [ ] 3. (M) Extract amount, deadline, who can apply and region with Claude, as structured output.
-- [ ] 4. (M) Ask a question in the terminal and get an answer with official links, using those 20 grants.
+- [x] 1. (S) Crear el repositorio público con el README y estos documentos.
+- [x] 2. (M) Descargar 20 ayudas reales de la BDNS, guardarlas y enseñarlas en una página.
+- [ ] 3. (M) Sacar con Claude el importe, el plazo, quién puede pedirla y la zona, leyendo los PDF.
+- [ ] 4. (M) Hacer una pregunta y recibir una respuesta con enlaces oficiales, usando esas 20 ayudas.
 
-## Stage 2: a real application
+## Etapa 2: una aplicación de verdad
 
-- [ ] 5. (L) NestJS project with hexagonal architecture; move the code from stage 1 into it, with tests.
-- [ ] 6. (M) PostgreSQL with pgvector in Docker; store the grants.
-- [ ] 7. (L) Load all the grants for Andalusia and the national government, including the attached PDFs.
-- [ ] 8. (M) Search by meaning and by filters (region, deadline, who can apply).
-- [ ] 9. (M) Simple web page for asking questions.
+- [ ] 5. (L) Proyecto NestJS con arquitectura hexagonal; pasar ahí el código de la etapa 1, con pruebas.
+- [ ] 6. (M) PostgreSQL con pgvector en Docker; guardar las ayudas.
+- [ ] 7. (L) Cargar todas las ayudas de Andalucía y del Estado, con sus PDF.
+- [ ] 8. (M) Buscar por significado y por filtros (zona, plazo, quién puede pedirla).
+- [ ] 9. (M) Página web para hacer preguntas.
 
-## Stage 3: prove that it works
+## Etapa 3: demostrar que funciona
 
-- [ ] 10. (M) 20 test questions with known answers.
-- [ ] 11. (M) Run the tests and evals in CI.
-- [ ] 12. (S) Track the tokens and cost of each question.
+- [ ] 10. (M) 20 preguntas de prueba con respuesta conocida.
+- [ ] 11. (M) Pasar las pruebas y las evaluaciones en cada cambio (CI).
+- [ ] 12. (S) Medir los tokens y el coste de cada pregunta.
 
-## Later
+## Más adelante
 
-- Deploy to AWS.
-- MCP server.
-- Rest of Spain, individuals, non-profits, filters, email alerts, BOE.
+- Publicar en AWS.
+- Servidor MCP.
+- Resto de España, particulares, asociaciones, filtros, avisos por correo y BOE.
