@@ -4,6 +4,7 @@ import { statusOn } from '../src/aids/status.ts';
 import { TOPICS, type Aid } from '../src/aids/types.ts';
 import { grantPageUrl } from '../src/bdns/client.ts';
 import type { GrantsFile } from '../src/bdns/types.ts';
+import { canBeShown, isForPeople, type ExplainedGrant } from '../src/explain/explained.ts';
 
 type Grant = GrantsFile['grants'][number];
 
@@ -13,8 +14,15 @@ const readJson = async <T>(path: string) =>
 
 const aids = await readJson<Aid[]>('data/aids.json');
 const file = await readJson<GrantsFile>('data/grants.json');
-const explained = new Set(aids.map((aid) => aid.bdnsId));
-const grants = file.grants.filter((grant) => !explained.has(grant.codigoBDNS));
+const byClaude = await readJson<ExplainedGrant[]>('data/explained.json');
+const shownByClaude = byClaude.filter(canBeShown).map(({ aid }) => aid);
+// Out of the raw list: the ones already explained, and the ones no person can apply for.
+const hidden = new Set([
+  ...aids.map((aid) => aid.bdnsId),
+  ...shownByClaude.map((aid) => aid.bdnsId),
+  ...byClaude.filter(({ audience }) => !isForPeople(audience)).map(({ bdnsId }) => bdnsId),
+]);
+const grants = file.grants.filter((grant) => !hidden.has(grant.codigoBDNS));
 
 const escape = (text: string) =>
   text.replace(/[&<>"']/g, (char) => `&#${char.charCodeAt(0)};`);
@@ -36,7 +44,7 @@ function cardAttributes(topics: string[], opens = '', closes = '', always = fals
   return `data-topics="${escape(topics.join(' '))}" data-opens="${escape(opens)}" data-closes="${escape(closes)}"${always ? ' data-always' : ''}`;
 }
 
-function aidCard(aid: Aid): string {
+function aidCard(aid: Aid, author: 'hand' | 'claude'): string {
   return `<li class="aid" ${cardAttributes(aid.topics, aid.opens, aid.closes, aid.always)}>
   <p class="when"><b class="status"></b></p>
   <h3>${escape(aid.title)}</h3>
@@ -48,7 +56,7 @@ function aidCard(aid: Aid): string {
   <p>${escape(aid.how)}</p>
   ${aid.deadlineNote ? `<p><b>Sobre el plazo:</b> ${escape(aid.deadlineNote)}</p>` : ''}
   <p class="links">${aid.sources.map((s) => `<a href="${escape(s.url)}" target="_blank" rel="noopener">${escape(s.name)}</a>`).join('')}</p>
-  <p class="soft checked">Comprobado el ${longDate(aid.checkedAt)}</p>
+  <p class="soft checked">${author === 'claude' ? 'Resumen automático hecho con IA' : 'Comprobada'} el ${longDate(aid.checkedAt)}</p>
 </li>`;
 }
 
@@ -123,9 +131,9 @@ footer { border-top:1px solid var(--line); margin-top:40px; padding-top:20px; pa
   <p class="soft" id="count" role="status"></p>
   <section>
     <h2>Explicadas</h2>
-    <p class="soft">Resumidas a mano a partir de la fuente oficial. Más adelante lo hará la IA.</p>
+    <p class="soft">Resumidas a partir de la fuente oficial. Si el resumen es automático, lo pone al final.</p>
     <ul class="list">
-${aids.map(aidCard).join('\n')}
+${[...aids.map((aid) => aidCard(aid, 'hand')), ...shownByClaude.map((aid) => aidCard(aid, 'claude'))].join('\n')}
     </ul>
   </section>
   <section>
@@ -192,4 +200,4 @@ readTopic();
 
 await mkdir(new URL('demo/', root), { recursive: true });
 await writeFile(new URL('demo/index.html', root), html);
-console.log(`Created demo/index.html with ${aids.length} explained aids and ${grants.length} grants`);
+console.log(`Created demo/index.html with ${aids.length + shownByClaude.length} explained aids and ${grants.length} grants`);

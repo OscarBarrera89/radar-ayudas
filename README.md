@@ -15,6 +15,8 @@ Necesitas Node 22.18 o posterior.
 ```
 npm install
 npm run download   # descarga ayudas reales de la BDNS (medio minuto)
+npm run explain -- --dry-run   # cuánto costaría resumirlas con IA; no gasta nada
+npm run explain    # resume 5 con Claude; necesita una clave (mira .env.example)
 npm run page       # crea demo/index.html; ábrelo en el navegador
 ```
 

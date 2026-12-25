@@ -8,6 +8,7 @@
   },
   "scripts": {
     "download": "node scripts/download-grants.ts",
+    "explain": "node --env-file-if-exists=.env scripts/explain-grants.ts",
     "page": "node scripts/build-page.ts",
     "test": "node --test",
     "typecheck": "tsc --noEmit"
@@ -15,5 +16,10 @@
   "devDependencies": {
     "@types/node": "^24.19.5",
     "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
   }
 }

@@ -9,7 +9,7 @@ Objetivo: una primera versión que funcione de punta a punta en unas dos semanas
 - [x] 1. (S) Crear el repositorio público con el README y estos documentos.
 - [x] 2. (M) Descargar 20 ayudas reales de la BDNS, guardarlas y enseñarlas en una página.
 - [x] 3. (M) Elegir tema, con ayudas de todo tipo para Alcalá de Guadaíra.
-- [ ] 4. (M) Que Claude lea los documentos oficiales y los resuma como las ayudas explicadas a mano.
+- [ ] 4. (M) Que Claude lea los documentos oficiales y los resuma como las ayudas de `data/aids.json`. Programado y probado con respuestas simuladas; falta ejecutarlo con la IA de verdad y revisar el resultado.
 - [ ] 5. (M) Hacer una pregunta dentro de un tema y recibir una respuesta con enlaces oficiales.
 
 ## Etapa 2: una aplicación de verdad

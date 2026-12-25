@@ -46,6 +46,18 @@ No incluye: rellenar o enviar solicitudes, ni dar asesoramiento legal.
 5. Si el dinero ya tiene destinatario, no se ofrece como algo que se pueda pedir.
 6. Si no se conoce la fecha de cierre, lo dice. No da por abierta una ayuda sin saberlo.
 
+## Cómo se evita que la IA se invente datos
+
+- Lee el documento oficial completo, no solo el título.
+- Tiene que copiar frases literales que apoyen lo que dice. El programa busca esas frases en el documento. Si falta alguna, la explicación no se enseña.
+- Si el documento está escaneado, las frases no se pueden comprobar. Tampoco se enseña hasta revisarla.
+- Las fechas y los enlaces salen de la base de datos oficial siempre que los tenga, no de la IA.
+- Que las frases existan no garantiza que el resumen sea correcto. Por eso hacen falta también las preguntas de prueba.
+
+## Gasto en IA
+
+Cada ejecución explica cinco ayudas y para antes de pasar de un dólar, según un cálculo aproximado. Los dos límites se pueden cambiar. Se puede ver el coste aproximado antes, sin gastar nada.
+
 ## Fuentes de datos
 
 **Webs oficiales de cada administración**: la Junta y VIVE Alcalá, la empresa municipal de vivienda. Los pisos protegidos no están en la base de datos de subvenciones, y las tarjetas tampoco las hemos encontrado ahí. Por ahora se resumen a mano en `data/aids.json`, con su fuente y la fecha en que se comprobaron. Cada web es distinta, y la de VIVE Alcalá no tiene canal de noticias automático (RSS).
