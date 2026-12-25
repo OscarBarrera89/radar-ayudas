@@ -1,7 +1,783 @@
 {
   "source": "Origen de los datos: Intervención General de la Administración del Estado (BDNS)",
-  "downloadedAt": "2026-12-23T22:01:08.879Z",
+  "downloadedAt": "2026-12-25T17:48:28.758Z",
   "grants": [
+    {
+      "id": 1151362,
+      "organo": {
+        "nivel1": "AUTONOMICA",
+        "nivel2": "ANDALUCÍA",
+        "nivel3": "CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "949801",
+      "fechaRecepcion": "2026-12-18",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 16900000,
+      "mrr": false,
+      "descripcion": "ORDEN DE 17 DE DICIEMBRE DE 2026 BBRR_SUBVENIÓN CONCURRENCIA COMPETITIVA_ACCESIBILIDAD_2026",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        },
+        {
+          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "CONSTRUCCIÓN",
+          "codigo": "F"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES61 - ANDALUCIA"
+        }
+      ],
+      "descripcionFinalidad": "Acceso a la vivienda y fomento de la edificación",
+      "descripcionBasesReguladoras": "Orden por la que se aprueban las bases reguladoras para la concesión de subven, en régimen de concurrencurren competitiva, para la rehabilitación en materia de accesibilidad de edifiios de tipología residencial colectiva en la CAA y se efectua su convocat",
+      "urlBasesReguladoras": "https://juntadeandalucia.es/eboja.html",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "Desde las 9:00 horas del 1 de abril de 2027",
+      "textFin": "Un mes desde fecha de inicio",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1579199,
+          "descripcion": "Texto en castellano de la convocatoria",
+          "nombreFic": "TextoConvocatoria.pdf",
+          "long": 9291325,
+          "datMod": "2026-12-18",
+          "datPublicacion": "2026-12-18"
+        }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "vivienda"
+    },
+    {
+      "id": 1150733,
+      "organo": {
+        "nivel1": "AUTONOMICA",
+        "nivel2": "ANDALUCÍA",
+        "nivel3": "CONSEJERÍA DE VIVIENDA, JUVENTUD Y ORDENACIÓN DEL TERRITORIO"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "949172",
+      "fechaRecepcion": "2026-12-16",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concesión directa - canónica",
+      "presupuestoTotal": 17000000,
+      "mrr": false,
+      "descripcion": "Orden de 17 de diciembre de 2026 , por la que se establecen las bases reguladoras para la concesión de ayudas al alquiler, en régimen de concurrencia no competitiva, a las víctimas de violencia de género, personas objeto de desahucio de su vivienda habitu",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "OTROS SERVICIOS",
+          "codigo": "T"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES61 - ANDALUCIA"
+        }
+      ],
+      "descripcionFinalidad": "Acceso a la vivienda y fomento de la edificación",
+      "descripcionBasesReguladoras": "Orden 17 de diciembre 2026 se establecen las BBRR, para la concesión de ayudas al alquiler, en régimen de concurr no competitiva, a las víctimas de violencia de género, person objeto de desahucio, pesonas sin hogar y otras especialm vulnerabl",
+      "urlBasesReguladoras": "https://juntadeandalucia.es/eboja/2026/520/BOJA26-520-00039-16969-01_00348193.pdf",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": "2027-01-25",
+      "fechaFinSolicitud": "2027-02-05",
+      "textInicio": null,
+      "textFin": null,
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1582994,
+          "descripcion": "Texto en castellano de la convocatoria",
+          "nombreFic": "TextoConvocatoria.pdf",
+          "long": 8877520,
+          "datMod": "2026-12-23",
+          "datPublicacion": "2026-12-23"
+        }
+      ],
+      "anuncios": [
+        {
+          "numAnuncio": 227057,
+          "titulo": "Propuesta extracto de la Orden por la que se establecen las bases reguladoras para la concesión de ayudas al alquiler, en régimen de concurrencia no competitiva, a las víctimas de violencia de género, personas objeto de desahucio de su vivienda habitual,",
+          "tituloLeng": null,
+          "texto": "<p>BDNS (Identif.)</p><p></p><p>De conformidad con lo previsto en los artículos 17.3.b) y 20.8.a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria cuyo texto completo puede consultarse en la Base de Datos Nacional de Subvenciones (http://www.pap.minhap.gob.es/bdnstrans) y en el presente BOJA:</p><p></p><p>Primero. Convocatoria.</p><p>1. Por la presente orden se convoca en el año 2027 ayudas al alquiler en régimen de concurrencia no competitiva a las víctimas de violencia de género, de violencia sexual, de trata o de explotación de seres humanos, familias monoparentales y monomarentales, personas objeto de desahucio de su vivienda habitual, personas en situación de chabolismo, infravivienda y en emergencia habitacional, personas sin hogar y otras personas especialmente vulnerables, en la cuantía total máxima de esta convocatoria y con cargo a los créditos presupuestarios que se especifica en el punto 6 de esta convocatoria.</p><p>2. Será de aplicación a la presente convocatoria el régimen jurídico contenido en el apartado 3 del cuadro resumen de las bases reguladoras, en concordancia con el artículo 2 del texto articulado de las bases reguladoras tipo para la concesión de subvenciones en régimen de concurrencia no competitiva, aprobadas por Orden de 20 de diciembre de 2019.</p><p>3. De igual forma, se publican en la presente orden:</p><p>a) Anexo I: Formulario de solicitud.</p><p>b) Anexo II: Formulario de alegaciones, aceptación y presentación de documentos.</p><p>c) Anexo III: Formulario de justificación de la subvención.</p><p></p><p>Segundo. Objeto.</p><p>Esta ayuda tiene por objeto la concesión de ayudas al alquiler a las personas especialmente vulnerables como consecuencia de ser personas víctimas de violencia de género, de violencia sexual, de trata o de explotación de seres humanos, a las familias monoparentales o monomarentales, a las personas objeto de desahucio de su vivienda habitual, a las personas en situación de chabolismo, infravivienda y en emergencia habitacional, a las personas sin hogar y a otras personas especialmente vulnerables que tengan dificultades para hacer frente al pago del alquiler de su vivienda o habitación, y cuya condición se acredite por los servicios sociales de la Comunidad Autónoma o de la Administración Local correspondiente, o por los organismos o entidades que correspondan según el caso.</p><p></p><p>Tercero. Beneficiarios.</p><p>Podrán ser beneficiarias de las ayudas previstas en la presente orden las personas especialmente vulnerables como consecuencia de ser víctimas de violencia de género, de violencia sexual, de trata o de explotación de seres humanos, a las familias monoparentales o monomarentales, a las personas objeto de desahucio de su vivienda habitual, a las personas en situación de chabolismo, infravivienda y en emergencia habitacional, a las personas sin hogar y a otras personas especialmente vulnerables.</p><p></p><p>Cuarto. Bases reguladoras.</p><p>Esta convocatoria se regirá por las bases reguladoras que se aprueban con la presente orden.</p><p></p><p>Quinto. Importe.</p><p>1. El crédito presupuestario para atender a la financiación de las ayudas que se convocan asciende a 17.000.000 euros y es de financiación estatal para la anualidad 2027.</p><p>Para el caso de ayudas de alquiler de viviendas se podrá subvencionar una cuantía máxima de seis mil euros (6.000 €), teniendo en cuenta además que el importe máximo de financiación será de quinientos euros (500 €) mensuales, incluidos los gastos de comunidad, en su caso.</p><p>Para el caso de ayudas de alquiler de habitación se podrá subvencionar una cuantía máxima de dos mil cuatrocientos euros (2.400 €), teniendo en cuenta además que el importe máximo de financiación será de doscientos euros (200 €) mensuales, incluidos los gastos de comunidad, en su caso.</p><p>2. El crédito presupuestario para atender a la financiación de las ayudas que se convocan se desglosa en el siguiente cuadro, donde se consignan las partidas presupuestarias y la distribución provincial, teniendo en cuenta el peso poblacional de cada una de ellas en el conjunto de la Comunidad Autónoma, según las cifras oficiales de población resultantes de la última revisión del Padrón municipal publicado a fecha 1 de enero de 2025 y el número de solicitudes recibidas en convocatorias anteriores:</p><p></p><p>DELEGACIÓN TERRITORIAL        PARTIDA PRESUPUESTARIA                           FINANCIACIÓN ESTATAL</p><p>ALMERÍA                               1700181252 G/43A/48307/04 S0096               1.247.520,63 €</p><p>CÁDIZ                                   1700182252 G/43A/48307/11 S0096               2.104.214,84 €</p><p>CÓRDOBA                              1700183252 G/43A/48307/14 S0096               1.438.473,69 €</p><p>GRANADA                              1700184252 G/43A/48307/18 S0096               2.686.539,76 €</p><p>HUELVA                                 1700185252 G/43A/48307/21 S0096               1.153.831,76 €</p><p>JAÉN                                     1700186252 G/43A/48307/23 S0096               1.298.094,52 €</p><p>MÁLAGA                                1700187252 G/43A/48307/29 S0096               3.657.792,44 €</p><p>SEVILLA                                1700188252 G/43A/48307/41 S0096               3.413.532,36 €</p><p>                                                                TOTAL                                    17.000.000,00 €</p><p></p><p>La subvención media se estima en cuatro mil doscientos euros (4.200,00 €), por lo que el crédito asignado permitiría resolver aproximadamente unas cuatro mil ayudas.</p><p></p><p>Sexto. Plazo de presentación de solicitudes.</p><p> El plazo de presentación de solicitudes comenzará el 25 de enero de 2027, a las 9:00 horas y finalizará el 5 de febrero de 2027, a las 23:59 horas. En caso de que se produzca el agotamiento del crédito asignado a esta convocatoria antes de la finalización del plazo de presentación de solicitudes, se dará por finalizado dicho plazo, de conformidad con el artículo 12 de las bases reguladoras tipo.</p><p></p><p>Séptimo. Otros datos.</p><p>1. El procedimiento para la concesión se iniciará a solicitud de la persona interesada y se tramitará en régimen de concurrencia no competitiva, y en atención a la mera concurrencia de la determinada situación de la persona perceptora, sin que sea necesario establecer la comparación de las solicitudes ni la prelación entre las mismas. De acuerdo con lo dispuesto en el artículo 16 del texto articulado de las bases reguladoras, la instrucción de las solicitudes se efectuará siguiendo el orden correlativo de entrada en el registro de la Delegación Territorial de Vivienda, Juventud y Ordenación del Territorio y Fomento y Movilidad de cada provincia, y hasta el límite de la consignación presupuestaria.</p>",
+          "textoLeng": null,
+          "url": "https://juntadeandalucia.es/boja/2026/520/2",
+          "cve": null,
+          "desDiarioOficial": "BOJA. B.O. DE LA JUNTA DE ANDALUCÍA",
+          "datPublicacion": "2026-12-23"
+        }
+      ],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "vivienda"
+    },
+    {
+      "id": 1150639,
+      "organo": {
+        "nivel1": "AUTONOMICA",
+        "nivel2": "ANDALUCÍA",
+        "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "949078",
+      "fechaRecepcion": "2026-12-16",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concesión directa - canónica",
+      "presupuestoTotal": 24000000,
+      "mrr": false,
+      "descripcion": "Resolución  de la D.G. de Inclusión, Convivencia y Participación, por la que se convoca la Beca 6000 dirigida a facilitar la permanencia en el Sistema Educativo del alumnado de Bachillerato o de Ciclos Formativos de G. M. de F.P.I. para el curso 2026/2027",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "Actividades deportivas, recreativas y de entretenimiento",
+          "codigo": "93"
+        },
+        {
+          "descripcion": "Educación",
+          "codigo": "85"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES61 - ANDALUCIA"
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": ", conjunta de las Consejerías de Educación y Empleo, por la que se establecen las Bases Reguladoras de la Beca 6000",
+      "urlBasesReguladoras": "www.juntadeandalucia.es/boja",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "A partir del día siguiente de la publicación extracto.",
+      "textFin": "Un mes a partir del día siguiente de la publicación extracto.",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1577325,
+          "descripcion": "Texto en castellano de la convocatoria",
+          "nombreFic": "TextoConvocatoria.pdf",
+          "long": 121919,
+          "datMod": "2026-12-16",
+          "datPublicacion": "2026-12-16"
+        }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
+    {
+      "id": 1150589,
+      "organo": {
+        "nivel1": "AUTONOMICA",
+        "nivel2": "ANDALUCÍA",
+        "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "949028",
+      "fechaRecepcion": "2026-12-16",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concesión directa - canónica",
+      "presupuestoTotal": 750000,
+      "mrr": false,
+      "descripcion": "Resolución de 15 de diciembre de 2026, Convocatoria Beca Adriano 2026-2027, dirigida a facilitar la permanencia en el sistema educativo del alumnado que curse alguna de las enseñanzas incluidas en su ámbito de aplicación",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "Actividades deportivas, recreativas y de entretenimiento",
+          "codigo": "93"
+        },
+        {
+          "descripcion": "Educación",
+          "codigo": "85"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES61 - ANDALUCIA"
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": "Orden de 29 enero 2014, por la que se establecen bases reguladoras de la Beca Adriano dirigida a facilitar la permanencia en el sistema educativo del alumnado que curse alguna de las enseÑanzas incluidas en su ámbito aplicac. y conv.2013-2014 curso e",
+      "urlBasesReguladoras": "www.juntadeandalucia.es/boja",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "A partir del dia siguiente publicación extracto en BOJA",
+      "textFin": "Un mes, a partir día siguiente publicación extracto en BOJA",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1577209,
+          "descripcion": "Texto en castellano de la convocatoria",
+          "nombreFic": "TextoConvocatoria.pdf",
+          "long": 139146,
+          "datMod": "2026-12-16",
+          "datPublicacion": "2026-12-16"
+        }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
+    {
+      "id": 1150420,
+      "organo": {
+        "nivel1": "AUTONOMICA",
+        "nivel2": "ANDALUCÍA",
+        "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "948859",
+      "fechaRecepcion": "2026-12-15",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concesión directa - canónica",
+      "presupuestoTotal": 537500,
+      "mrr": false,
+      "descripcion": "Resolución de 16 de diciembre de 2026 Ayudas Indiv.Transporte escolar 26-27",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "Actividades deportivas, recreativas y de entretenimiento",
+          "codigo": "93"
+        },
+        {
+          "descripcion": "Educación",
+          "codigo": "85"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES61 - ANDALUCIA"
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": ", por la que se regula la organización y gestión del servicio de transporte público regular de uso especial de escolares por carretera y las ayudas individualizadas reguladas en el Decreto 287/2009, de 30 de junio, por el que se regula la prestaciónt",
+      "urlBasesReguladoras": "www.juntadeandalucia.es/boja",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": "2026-12-24",
+      "fechaFinSolicitud": "2027-01-24",
+      "textInicio": "A partir del día siguiente de la publicación extracto en BOJA.",
+      "textFin": "Un mes a partir del día siguiente de la publicación extracto en BOJA.",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1582367,
+          "descripcion": "Texto en castellano de la convocatoria",
+          "nombreFic": "TextoConvocatoria.pdf",
+          "long": 2326025,
+          "datMod": "2026-12-23",
+          "datPublicacion": "2026-12-23"
+        }
+      ],
+      "anuncios": [
+        {
+          "numAnuncio": 227002,
+          "titulo": "Propuesta de extracto de la resolución de la Dirección General de Inclusión, Convivencia y Participación, por la que se efectúa la convocatoria pública de las Ayudas Individualizadas para el Transporte escolar en el curso académico 2026/2027",
+          "tituloLeng": null,
+          "texto": "<p>BDNS:</p><p></p><p>De conformidad con lo previsto en los artículos 17.3 b) y 20.8 a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria cuyo texto completo puede consultarse en la Base de Datos Nacional de Subvenciones (http://www.pap.minhap.gob.es/bdnstrans) y en el presente BOJA.</p><p></p><p>Primero. Convocatoria.</p><p>Se convocan ayudas individualizadas para el transporte escolar en el curso académico 2026/2027, en la modalidad de concesión en régimen de concurrencia no competitiva.</p><p></p><p>Segundo. Beneficiarios.</p><p>Podrán obtener las ayudas:</p><p>a) El alumnado del segundo ciclo de Educación Infantil, de Educación Primaria, de Educación Secundaria Obligatoria, de Bachillerato y de Formación Profesional Inicial de los centros docentes sostenidos con fondos públicos, que esté obligado a desplazarse fuera de su localidad de residencia, por inexistencia, en la misma, de la etapa educativa correspondiente, o que resida en núcleos dispersos de población o en edificaciones diseminadas y no pueda hacer uso de ninguna de las modalidades a que se refieren las letras a), b) y c) del artículo 7 del Decreto 287/2009, de 30 de junio, por el que se regula la prestación gratuita del servicio complementario de transporte escolar para el alumnado de los Centros docentes sostenidos con fondos públicos.</p><p></p><p>b) El alumnado de la modalidad de artes del Bachillerato y de Ciclos Formativos de Formación Profesional Inicial que, por su especificidad y dificultad de generalización, se encuentren implantados en centros docentes sostenidos con fondos públicos alejados de su localidad de residencia.</p><p></p><p>c) El alumnado beneficiario del servicio que entre su domicilio y la parada establecida de la ruta escolar más cercana a dicho domicilio, cuando el desplazamiento sea superior a dos kilómetros.</p><p></p><p>d) El alumnado escolarizado en un centro específico de educación especial sostenido con fondos públicos ubicado en la misma o en distinta localidad de la del domicilio familiar, cuando las necesidades derivadas de su discapacidad dificulten su desplazamiento al centro, de acuerdo con lo que establezca el dictamen de escolarización.</p><p></p><p>e) El alumnado que teniendo garantizada en el momento de la matriculación la prestación gratuita del servicio complementario de transporte escolar, pero que no ha podido hacer uso de la misma, durante algún periodo del primer trimestre del curso actual, por imposibilidad material de prestación del servicio programado, y que cursa las enseñanzas de segundo ciclo de Educación Infantil, de Educación Primaria, de Educación Secundaria Obligatoria y de Bachillerato.</p><p></p><p></p><p></p><p>Tercero. Objeto:</p><p>Las ayudas individualizadas para el transporte escolar tienen como objeto financiar los gastos de transporte del alumnado beneficiario del servicio que no pueda hacer uso de ninguna de las modalidades a que se refieren las letras a), b) y c) del artículo 7 del Decreto 287/2009, de 30 de junio.</p><p></p><p>Cuarto. Bases reguladoras.</p><p>La presente convocatoria se regirá por la normativa establecida en el citado Decreto 287/2009, de 30 de junio y por la Orden de 3 de diciembre de 2010 que regula la organización y gestión del servicio de transporte público regular de uso especial de escolares por carretera y las ayudas individualizadas.</p><p></p><p>Quinto. Importe:</p><p>1. El límite máximo presupuestario estimado para esta convocatoria correspondiente al curso 2026/2027 es el siguiente:</p><p>a) Para las ayudas dirigidas al alumnado dispuesto en el apartado 1 del Resuelvo Primero: 3.500.000 euros. Los gastos ocasionados se efectuarán con cargo al Presupuesto de la Comunidad Autónoma de Andalucía del año 2027 y se concederán con cargo a la partida presupuestaria 1100010900/G/42F/48005/00/01.</p><p>b) Para las ayudas dirigidas al alumnado dispuesto en el apartado 2 del Resuelvo Primero: 37.500 euros. Los gastos ocasionados se efectuarán con cargo al Presupuesto de la Comunidad Autónoma de Andalucía del año 2027 y se concederán con cargo a la partida presupuestaria 1100010900/G/42F/48006/00/01.</p><p>c) Para las ayudas dirigidas al alumnado dispuesto en el apartado 3 del Resuelvo Primero: 500.000 euros. Los gastos ocasionados se efectuarán con cargo al Presupuesto de la Comunidad Autónoma de Andalucía del año 2027 y se concederán con cargo a la partida presupuestaria 1100010900/G/42F/48006/00/01.</p><p></p><p>2. Las cuantías de las ayudas individualizadas de transporte para esta convocatoria correspondiente al curso 2026/2027 se diversificarán con arreglo a la siguiente escala:</p><p>a) De acuerdo con el artículo 10 de la Orden de 3 de diciembre del 2010, las cuantías de las ayudas individualizadas de transporte para esta convocatoria correspondiente al curso 2026/2027 se diversificarán con arreglo a la siguiente escala:</p><p> - A partir de 2 km para las enseñanzas obligatorias y de Educación Infantil, o de 5 km en el caso de las enseñanzas postobligatorias y hasta 10 km.: se concederá una cuantía de hasta 192 euros.</p><p> - De más de 10 km a 30 km.: se concederá una cuantía proporcional al número de kilómetros recorridos entre el domicilio familiar del alumnado y el centro docente en el que se encuentre matriculado, con un máximo de 386 euros.</p><p> - De más de 30 km a 50 km: se concederá una cuantía proporcional al número de kilómetros recorridos entre el domicilio familiar del alumnado y el centro docente en el que se encuentre matriculado, con un máximo de 763 euros.</p><p> - De más de 50 km a 100 km: se concederá una cuantía proporcional al número de kilómetros recorridos entre el domicilio familiar del alumnado y el centro docente en el que se encuentre matriculado, con un máximo de 937 euros.</p><p> - A partir de 100 km: 937 euros.</p><p></p><p>b) Para el alumnado escolarizado en aulas específicas y en centros específicos de educación especial:</p><p> - A partir de 2 km y hasta 10 km: se concederá una ayuda por importe de hasta 3.750 euros.</p><p> - De más de 10 Km y hasta 30 km: se concederá una ayuda por importe de hasta 4.500 euros.</p><p> - De más de 30 km y hasta 50 km: se concederá una ayuda por importe de hasta 7.500 euros.</p><p> - A partir de 50 Km: se concederá una ayuda por importe de hasta 11.500 euros.</p><p></p><p>c) Para el alumnado al que se refiere el Resuelvo Primero.3 de la presente Resolución:</p><p>    • A partir de 2 km y hasta 10 km: se concederá una ayuda por importe de hasta 1.875 euros.</p><p>    • De más de 10 Km y hasta 30 km: se concederá una ayuda por importe de hasta 2.250 euros.</p><p>    • De más de 30 km y hasta 50 km: se concederá una ayuda por importe de hasta 3.750 euros.</p><p>    • A partir de 50 Km: se concederá una ayuda por importe de hasta 5.750 euros.</p><p></p><p>      A las cantidades señaladas anteriormente para estas ayudas se detraerá proporcionalmente, en su caso, el importe correspondiente a los días que dicho alumnado hubiera podido hacer uso de las modalidades de transporte a), b) y c) estipuladas en el artículo 7 del Decreto 287/2009, de 30 de junio.</p><p></p><p>3. La concesión de las cuantías de las ayudas estará limitada por las disponibilidades presupuestarias existentes del ejercicio económico 2027.</p><p></p><p>Sexto. Presentación de solicitudes, plazo y documentación.</p><p>1. La solicitud de ayuda se cumplimentará, preferentemente, mediante el formulario electrónico que se encuentra disponible en la Secretaría Virtual de los centros educativos de la Consejería de Educación www.juntadeandalucia.es/educacion/secretariavirtual/.</p><p></p><p>2. En el caso de no presentar la solicitud por vía telemática, éstas se presentarán preferentemente en la Secretaría del centro docente donde, durante el curso 2026/2027, esté matriculado el alumno o alumna solicitante de la ayuda individualizada de trasporte escolar y para el que solicite esta ayuda.</p><p></p><p>3. El plazo para la presentación de las solicitudes será de un mes a contar desde el día siguiente al que se publique en el Boletín Oficial de la Junta de Andalucía este extracto previsto en el artículo 20.8 a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.</p><p></p>",
+          "textoLeng": null,
+          "url": "https://juntadeandalucia.es/boja/2026/246/8",
+          "cve": null,
+          "desDiarioOficial": "BOJA. B.O. DE LA JUNTA DE ANDALUCÍA",
+          "datPublicacion": "2026-12-23"
+        }
+      ],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
+    {
+      "id": 1150275,
+      "organo": {
+        "nivel1": "AUTONOMICA",
+        "nivel2": "ANDALUCÍA",
+        "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "948714",
+      "fechaRecepcion": "2026-12-15",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 500000,
+      "mrr": false,
+      "descripcion": "Resolución de 16 de diciembre de 2026, de la Dirección General de Inclusión, Convivencia y Participación por la que se efectúa la convocatoria pública de la Beca Andalucía Segunda Oportunidad curso 2026-27",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "Actividades deportivas, recreativas y de entretenimiento",
+          "codigo": "93"
+        },
+        {
+          "descripcion": "Educación",
+          "codigo": "85"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES61 - ANDALUCIA"
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": ", por la que se modifica la Orden de 25 de julio de 2011, por la que se establecen las bases reguladoras de la Beca Andalucía Segunda Oportunidad, dirigida a facilitar la reincorporación de las personas jóvenes al sistema educativo para obtener una t",
+      "urlBasesReguladoras": "www.juntadeandalucia.es/boja",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": "2026-12-24",
+      "fechaFinSolicitud": "2027-01-24",
+      "textInicio": "A partir del día siguiente publicación extracto en BOJA",
+      "textFin": "Un mes, a partir día siguiente publicación extracto en BOJA",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1582415,
+          "descripcion": "Texto en castellano de la convocatoria",
+          "nombreFic": "TextoConvocatoria.pdf",
+          "long": 2605659,
+          "datMod": "2026-12-23",
+          "datPublicacion": "2026-12-23"
+        }
+      ],
+      "anuncios": [
+        {
+          "numAnuncio": 226968,
+          "titulo": "Extracto de la Resolución de la D.G. de Inclusión, Convivencia y Participación por la que se efectúa la convocatoria pública de la Beca Andalucía Segunda Oportunidad curso 2026-2027",
+          "tituloLeng": null,
+          "texto": "<p></p><p>BDNS:</p><p></p><p>De conformidad con lo previsto en los artículos 17.3 b) y 20.8 a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria cuyo texto completo puede consultarse en la Base de Datos Nacional de Subvenciones (http://www.pap.minhap.gob.es/bdnstrans) y en el presente BOJA.</p><p></p><p>Primero. Convocatoria.</p><p>Se realiza la convocatoria de la Beca Andalucía Segunda Oportunidad para el curso académico 2026/2027, en la modalidad de concesión en régimen de concurrencia competitiva, la siguiente linea de ayuda en el ámbito de la Consejería de Educación, en la cuantía total máxima y con cargo al crédito presupuestario que se indican a continuación:</p><p>LINEA CUANTÍA MÁXIMA PARTIDA PRESUPUESTARIA</p><p>Beca Andalucía Segunda Oportunidad 500.000 euros 1100010900/G/31P/48006/00/01</p><p></p><p>Segundo. Beneficiarios.</p><p>La Beca Andalucía Segunda Oportunidad va dirigida a personas con edades comprendidas entre los 18 y los 24 años de la Comunidad Autónoma de Andalucía que hayan abandonado el Sistema Educativo sin haber obtenido alguna titulación de Educación Secundaria Obligatoria o Educación Secundaria Postobligatoria.</p><p>Podrán ser personas beneficiarias aquellas que estando matriculadas del curso completo en las enseñanzas de Educación Secundaria Obligatoria para personas adultas, Bachillerato o Ciclos Formativos de Grado Medio de Formación Profesional Inicial o de Artes Plásticas y Diseño, cumplan con los requisitos establecidos en el artículo 3 de la Orden de 25 de julio, por la que se establecen las bases reguladoras de la Beca Andalucía Segunda Orpotunidad, dirigida a facilitar la reincorporación de las personas jóvenes al Sistema Educativo para obtener una titulación de Educación Secundaría.</p><p></p><p>Tercero. Objeto.</p><p>La Beca Andalucía Segunda Oportunidad  va dirigida específicamente al sector de población afectado por el denominado abandono educativo temprano y pretende ser un instrumento útil para facilitar la reincorporación al Sistema Educativo Andaluz de estas personas, compensando, por un lado, la ausencia de ingresos como consecuencia de la dedicación de la persona solicitante al estudio y, por otro, favoreciendo su formación, contando, por ello, con mayores posibilidades de encontrar un empleo cuando finalice su proceso formativo, accediendo al mercado de trabajo con las mejores condiciones de empleabilidad.</p><p></p><p>Cuarto. Bases reguladoras.</p><p>La presente Convocatoria se regirá por la normativa establecida en la Orden de 25 de julio de 2011, que establece las bases reguladoras de la Beca Andalucía Segunda Oportunidad, dirigida a facilitar la reincorporación de las personas jóvenes al sistema educativo para obtener una titulación de educación secundaria, y efectúa su convocatoria para el curso escolar 2011/2012.</p><p></p><p>Quinto. Importe.</p><p>1. De conformidad con el artículo 4 de las bases reguladoras, la cuantía mensual de la beca será de  450,00 €, correspondiente al 75% del IPREM mensual  del año en que se realiza la convocatoria.</p><p></p><p>2. El número de becas a conceder en esta convocatoria del curso 2026/2027 se establecerá en 100.</p><p></p><p>3. De acuerdo con el artículo 119.2.j) del Texto Refundido de la Ley General de la Hacienda Pública de la Junta de Andalucía, la concesión de la beca estará limitada por las disponibilidades presupuestarias existentes del ejercicio en el que se realice la convocatoria. El límite máximo presupuestario para esta convocatoria correspondiente al curso 2026/2027 es de 500.000 euros.</p><p></p><p>Sexto. Plazo de presentación de solicitudes.</p><p>El plazo para la presentación de las solicitudes será de un mes a contar desde el día siguiente al que se publique en el Boletín Oficial de la Junta de Andalucía este extracto previsto en el artículo 20.8 a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.</p><p></p><p>Séptimo. Otros datos.</p><p>1.- La solicitud se cumplimentará, preferentemente, mediante el formulario electrónico que se encuentra disponible en la Secretaría Virtual de los centros educativos de la Consejería de Educación  www.juntadeandalucia.es/educacion/secretariavirtual/.</p><p></p><p>2. Las solicitudes se presentarán, preferentemente, a través de la Secretaría Virtual, no obstante se estará a lo dispuesto en la Orden de 25 de julio de 2011.</p><p></p>",
+          "textoLeng": null,
+          "url": "https://juntadeandalucia.es/boja/2026/246/7",
+          "cve": null,
+          "desDiarioOficial": "BOJA. B.O. DE LA JUNTA DE ANDALUCÍA",
+          "datPublicacion": "2026-12-23"
+        }
+      ],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
+    {
+      "id": 1148517,
+      "organo": {
+        "nivel1": "ESTADO",
+        "nivel2": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+        "nivel3": "SUBSECRETARÍA DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "946956",
+      "fechaRecepcion": "2026-12-04",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 344358,
+      "mrr": false,
+      "descripcion": "Orden de 3 de diciembre de 2026, por la que se aprueba la convocatoria del programa de becas de prácticas 2027 para nacionales españoles Másteres ED y CEI",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO",
+          "codigo": "S"
+        },
+        {
+          "descripcion": "EDUCACIÓN",
+          "codigo": "Q"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES - ESPAÑA "
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": "Orden AUC/684/2019, de 19 de junio, por la que se establecen las bases reguladoras de la concesión de las becas de la Escuela Diplomática del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+      "urlBasesReguladoras": "https://www.boe.es/eli/es/o/2019/06/19/auc684/dof/spa/pdf",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "Día hábil siguiente a partir de la publicación del extracto de convocatoria en el BOE",
+      "textFin": "15 días hábiles a partir de la publicación del extracto de convocatoria en el BOE",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1570626,
+          "descripcion": "Documento de la convocatoria en español",
+          "nombreFic": "Orden de convocatoria de becas de prácticas 2026-2027.pdf.xsig.pdf",
+          "long": 246075,
+          "datMod": "2026-12-04",
+          "datPublicacion": "2026-12-04"
+        }
+      ],
+      "anuncios": [
+        {
+          "numAnuncio": 226484,
+          "titulo": "Extracto de la Orden de 3 de diciembre de 2026, por la que se aprueba la convocatoria del programa de becas de prácticas 2027 para nacionales españoles Másteres ED y CEI",
+          "tituloLeng": null,
+          "texto": "<p>Primero. Beneficiarios:Españoles que hayan superado el Máster de Formación Permanente en Diplomacia y Relaciones Internacionales, impartido en la Escuela Diplomática, así como españoles que hayan superado el Máster en Diplomacia y Función Pública Internacional, impartido en el CEI-Fundación Privada Centro de Estudios Internacionales.</p><p>Segundo. Objeto:La realización de un periodo de prácticas en los servicios centrales del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación o en representaciones diplomáticas en el exterior, para completar su formación en Relaciones Internacionales.</p><p>Tercero. Bases reguladoras:Orden AUC/684/2019, de 19 de junio, publicada el 22 de junio de 2019 en el Boletín Oficial del Estado.</p><p>Cuarto. Cuantía: Importe total de la convocatoria: 344.358€. Número de beneficiarios: 31. Duración: 9 meses como máximo. Desde marzo al 30 de noviembre de 2027.</p><p>Quinto. Plazo de presentación de solicitudes:Quince días hábiles a contar desde el día siguiente al de la publicación del extracto de la convocatoria en el BOE.  </p><p>Sexto. Otros datos:Los becarios realizarán sus prácticas en los Servicios Centrales o representaciones diplomáticas en el exterior del Ministerio de Exteriores, Unión Europea y Cooperación. De las 31 becas convocadas en el presente programa, 26 corresponden a puestos en servicios centrales del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación, y 5 a puestos en representaciones diplomáticas de España en el extranjero. De las 31 becas, 25 irán destinadas a alumnos que hayan superado el Máster de Formación Permanente en Diplomacia y Relaciones Internacionales impartido en la Escuela Diplomática, y 6 a alumnos que hayan superado el Máster en Diplomacia y Función Pública Internacional del CEI-Fundación Privada Centro de Estudios Internacionales. La finalización de las prácticas se producirá el 30 de noviembre de 2027 de manera improrrogable.</p>",
+          "textoLeng": null,
+          "url": "http://www.boe.es/diario_boe/verifica.php?acc=Verificar&c=BOE-B-2026-40206",
+          "cve": "BOE-B-2026-40206",
+          "desDiarioOficial": "BOE. BOLETÍN OFICIAL DEL ESTADO",
+          "datPublicacion": "2026-12-05"
+        }
+      ],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
+    {
+      "id": 1147302,
+      "organo": {
+        "nivel1": "ESTADO",
+        "nivel2": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+        "nivel3": "DIRECCIÓN GENERAL DE EVALUACIÓN Y COOPERACIÓN TERRITORIAL"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "945741",
+      "fechaRecepcion": "2026-12-01",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 49740,
+      "mrr": false,
+      "descripcion": "Resolución de la Secretaría de Estado de Educación de 13 de noviembre de 2026, por la que se convocan los Premios Nacionales eTwinning 2027 dirigidos a profesorado de enseñanzas oficiales no universitarias",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "EDUCACIÓN",
+          "codigo": "Q"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES - ESPAÑA "
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": "Orden ECI/1305/2005, de 20 de abril, de bases reguladoras de la concesión de subvenciones públicas en régimen de concurrencia competitiva (BOE de 12 de mayo)",
+      "urlBasesReguladoras": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2005-7751",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "Primer día hábil siguiente a la publicación de este extracto en el BOE",
+      "textFin": "15 días naturales a partir del primer día hábil siguiente a la publicación en el BOE",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1568531,
+          "descripcion": "Documento de la convocatoria en español",
+          "nombreFic": "report_2027_Convocatoria_Premios_2027_.pdf",
+          "long": 498487,
+          "datMod": "2026-12-02",
+          "datPublicacion": "2026-12-02"
+        }
+      ],
+      "anuncios": [
+        {
+          "numAnuncio": 226198,
+          "titulo": "Extracto de la Resolución de la Secretaría de Estado de Educación de 13 de noviembre de 2026, por la que se convocan los Premios Nacionales eTwinning 2027 dirigidos a profesorado de enseñanzas oficiales no universitarias",
+          "tituloLeng": null,
+          "texto": "<p>Primero. Beneficiarios:</p><p>Podrán participar en esta convocatoria las personas que sean docentes en activos en centros de enseñanza con fondos públicos o privados de cualquiera de las especialidades de las enseñanzas regladas del sistema educativo español de nivel no universitario.</p><p>Haber recibido un Sello de Calidad Nacional eTwinning en 2026 otorgado por el Servicio Nacional de Apoyo español por el proyecto que se presenta a la convocatoria.</p><p>No se tendrán en cuenta aquellas solicitudes que hayan obtenido Premio Nacional eTwinning en las convocatorias 2024,2025 y 2026.</p><p>Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.</p><p>A efectos de reconocimiento individual se considerarán premiados todos aquellos docentes de los proyectos seleccionados que hayan participado en la convocatoria, en calidad de docente representante o de docente anexado.</p><p> Aquel o aquella docente que presente la solicitud a la convocatoria será considerado docente representante del proyecto a efectos administrativos y de comunicación con el Servicio Nacional de Apoyo eTwinning. En aquellos proyectos con participación de más de un docente, se deberá adjuntar el modelo de adhesión a la solicitud (Anexo II) de la resolución de la convocatoria, cumplimentado y firmado digitalmente por cada uno de los docentes que, cumpliendo los requisitos establecidos en el apartado segundo, deseen optar a Premio Nacional por ese proyecto.</p><p>Segundo. Objeto:</p><p> </p><p>Se convocan, en régimen de concurrencia competitiva, 10 premios, considerados ayudas en especie, divididos en 6 categorias que consistirán en dos invitaciones individuales (máximo 20 invitaciones) a la Conferencia Anual Europea eTwinning 2027 que tendrá lugar en formato online y dos invitaciones individuales (máximo 20 invitaciones) a la ceremonia de entrega de premios y posterior actividad vinculada a proyectos educativos europeos que tendrá lugar en una localidad europea.</p><p> </p><p> </p><p>Tercero. Bases Reguladoras:</p><p>Orden ECI/1305/2005, de 20 de abril (BOE de 12 de mayo), de bases reguladoras de la concesión de subvenciones públicas en régimen de concurrencia competitiva.</p><p> </p><p>Cuarto. Cuantía:</p><p>La cuantía máxima destinada será de 49.740,00 euros.</p><p> </p><p>Quinto. Plazo de presentación de solicitudes:</p><p> El plazo de presentación de solicitudes será de 15 días naturales contados a partir del primer día hábil tras la publicación de la presente Resolución en BOE.</p><p> </p><p>Sexto. Otros datos:</p><p>Se formalizará una única solicitud por proyecto presentado a premio para cualquiera de las categorías. En aquellos proyectos que se presentan a la categoría 6 (proyectos eTwinning y Erasmus +) el proyecto debe llevar asociada una acción Erasmus+ y aportar documentación acreditativa de la participación en dicha acción, por parte de cada uno de los centros españoles incluidos en la solicitud..</p><p>El importe individual de cada uno de los diez premios, considerados “en especie” será de un máximo de 4.974 euros. Dicho importe incluirá los gastos asociados a las invitaciones a la ceremonia de entrega de premios (gastos de desplazamiento de ida y vuelta entre el lugar de origen y el lugar de celebración del evento y gastos de alojamiento), así como los gastos de desplazamiento, alojamiento e inscripción asociados a la actividad planteada en una localidad europea.</p><p>En caso de que alguna de las invitaciones vinculadas a los premios otorgados a los proyectos galardonados en cada categoría quedara vacante, esta podrá ser reasignada a docentes premiados participantes en esta convocatoria. La reasignación de vacante se realizará de una en una siguiendo el siguiente orden de prelación, hasta agotar las invitaciones disponibles:</p><p>1. Docente del proyecto premiado en la misma categoría de la que se derivan las invitaciones vacantes, si lo hubiese.</p><p>2. Docente del proyecto premiado con mayor puntuación en la categoría inmediatamente superior, según el orden establecido en el Anexo I. A efectos de orden sucesivo, se entenderá la categoría 1 como siguiente a la categoría 6.</p><p>3. En caso de persistir vacantes, podrán asignarse a docentes de proyectos premiados con mayor puntuación en cualquier otra categoría superior, siguiendo el orden sucesivo establecido en el Anexo I.</p><p>4. En caso de empate en la puntuación entre proyectos de una misma categoría, se aplicarán los criterios de desempate establecidos en el apartado 7.2.4 de esta convocatoria.</p>",
+          "textoLeng": null,
+          "url": "http://www.boe.es/diario_boe/verifica.php?acc=Verificar&c=BOE-B-2026-39857",
+          "cve": "BOE-B-2026-39857",
+          "desDiarioOficial": "BOE. BOLETÍN OFICIAL DEL ESTADO",
+          "datPublicacion": "2026-12-02"
+        }
+      ],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
+    {
+      "id": 1143830,
+      "organo": {
+        "nivel1": "ESTADO",
+        "nivel2": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+        "nivel3": "SECRETARÍA GENERAL DE UNIVERSIDADES"
+      },
+      "sedeElectronica": "https://sede.educacion.gob.es",
+      "codigoBDNS": "942269",
+      "fechaRecepcion": "2026-11-16",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 19780000,
+      "mrr": false,
+      "descripcion": "Orden de 13 de noviembre de 2026 del Ministerio de Ciencia, Innovación y Universidades por la que se convocan por tramitación anticipada las ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano».",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "EDUCACIÓN",
+          "codigo": "Q"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES - ESPAÑA "
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": "Orden CNU/880/2026, de 17 de agosto, por la que se aprueban las bases reguladoras de la concesión de ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano».",
+      "urlBasesReguladoras": "https://www.boe.es/eli/es/o/2026/08/17/cnu880",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "A partir del día siguiente a la publicación del extracto de la convocatoria en el BOE.",
+      "textFin": "Un mes desde la publicación del extracto de la convocatoria en el BOE.",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1576558,
+          "descripcion": "Orden de ampliación del plazo de la convocatoria",
+          "nombreFic": "report_MDR26 Orden Ampliación Plazo.pdf",
+          "long": 173822,
+          "datMod": "2026-12-15",
+          "datPublicacion": "2026-12-15"
+        },
+        {
+          "id": 1556156,
+          "descripcion": "Documento de la convocatoria en español",
+          "nombreFic": "report_Convocatoria Medrano.pdf",
+          "long": 363064,
+          "datMod": "2026-11-16",
+          "datPublicacion": "2026-11-16"
+        }
+      ],
+      "anuncios": [
+        {
+          "numAnuncio": 226974,
+          "titulo": "Extracto de modificación del extracto de la Orden de 13 de noviembre de 2026 del Ministerio de Ciencia, Innovación y Universidades por la que se convocan por tramitación anticipada las ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano».",
+          "tituloLeng": null,
+          "texto": "<p>Se modifica el apartado Sexto del Extracto publicado en BOE nº 286 de 17 de noviembre de 2026, que pasa a tener la redacción siguiente:</p><p>«Sexto. Plazo de presentación de solicitudes.</p><p>El plazo de presentación de las solicitudes será desde el día siguiente a la publicación del presente extracto de la convocatoria en el \"Boletín Oficial del Estado\" hasta el 31 de diciembre de 2026, ambos inclusive.»</p>",
+          "textoLeng": null,
+          "url": "http://www.boe.es/diario_boe/verifica.php?acc=Verificar&c=BOE-B-2026-41415",
+          "cve": "BOE-B-2026-41415",
+          "desDiarioOficial": "BOE. BOLETÍN OFICIAL DEL ESTADO",
+          "datPublicacion": "2026-12-17"
+        },
+        {
+          "numAnuncio": 225244,
+          "titulo": "Extracto de la Orden de 13 de noviembre de 2026 del Ministerio de Ciencia, Innovación y Universidades por la que se convocan por tramitación anticipada las ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano».",
+          "tituloLeng": null,
+          "texto": "<p>Primero. Beneficiarios.</p><p>Podrán obtener la condición de beneficiarios de las ayudas de movilidad «Luisa de Medrano» para el curso académico 2026-2027 los estudiantes que, a la finalización del plazo de presentación de solicitudes, reúnan los siguientes requisitos:</p><p>a) Estar matriculados en una universidad española en estudios conducentes a la obtención de un título oficial de Grado cuya modalidad de enseñanza tendrá que ser presencial. </p><p>b) Haber obtenido una plaza en la convocatoria del programa SICUE correspondiente al curso académico 2026-2027 </p><p>c) Haber superado en la universidad de origen un mínimo de 60 créditos con nota media mínima de 5, y estar matriculados en un mínimo de 30 créditos.</p><p>d) Que la provincia en la que se encuentre ubicada la universidad de destino de la plaza SICUE obtenida suponga un cambio de domicilio efectivo para el solicitante.</p><p> </p><p>Segundo. Objeto.</p><p>Las ayudas tienen por finalidad favorecer la movilidad académica del estudiantado universitario dentro del Sistema Universitario Español, promoviendo la igualdad de oportunidades en el acceso a experiencias formativas desarrolladas en universidades distintas de la de origen y contribuyendo a sufragar los gastos derivados de la realización de estancias de movilidad SICUE. </p><p> </p><p>Tercero. Bases reguladoras.</p><p>Las ayudas convocadas tienen la consideración de subvenciones en régimen de concurrencia competitiva, de acuerdo con lo dispuesto en la Orden CNU/880/2026, de 17 de agosto, por la que se aprueban sus bases reguladoras, y en la Ley 38/2003, de 17 de noviembre, General de Subvenciones.</p><p> </p><p>Cuarto. Número y cuantía de las ayudas.</p><p>Se convocan 2.300 ayudas de las que 115 se reservan a estudiantes con una discapacidad igual o superior al 33 por ciento.</p><p>La cuantía de la ayuda es de 900 euros mensuales por beneficiario, durante los meses que dure el programa de movilidad. Se incluye una cuantía adicional de 500 euros para desplazamiento, en caso de que el origen o destino de la movilidad se sitúe en comunidades autónomas insulares o en las ciudades de Ceuta y Melilla.</p><p> </p><p>Quinto. Duración.</p><p>En función de la duración de la estancia, se establecen las siguientes modalidades:</p><p>a) Estancias de curso completo, con una duración máxima de hasta nueve meses.</p><p>b) Estancias de medio curso, cuya duración se ajustará a la organización académica de la universidad de destino, abonándose en estos casos el equivalente a cinco meses de subvención.</p><p> </p><p>Sexto. Plazo de presentación de solicitudes.</p><p>El plazo de presentación de las solicitudes será de un mes desde la publicación del presente extracto de la convocatoria en el “Boletín Oficial del Estado”.</p><p> </p><p>Séptimo. Presentación de solicitudes</p><p>Las solicitudes se cumplimentarán en los formularios que, a tal efecto, el Ministerio de Ciencia, Innovación y Universidades hará accesibles en su sede electrónica. Junto con la solicitud, las personas interesadas deberán presentar:</p><p>a) Certificado expedido por la universidad de origen en el que conste la adjudicación de la plaza en el programa SICUE para el curso académico 2026-2027.</p><p>b) Certificación académica personal, en la que conste el número de créditos superados, los créditos matriculados y la nota media del expediente académico.</p><p>c) Documentación acreditativa de su matrícula en el curso académico 2026-2027.</p><p>d) Certificado de empadronamiento en el que conste el municipio de residencia del solicitante.</p>",
+          "textoLeng": null,
+          "url": "http://www.boe.es/diario_boe/verifica.php?acc=Verificar&c=BOE-B-2026-37866",
+          "cve": "BOE-B-2026-37866",
+          "desDiarioOficial": "BOE. BOLETÍN OFICIAL DEL ESTADO",
+          "datPublicacion": "2026-11-17"
+        }
+      ],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
+    {
+      "id": 1143790,
+      "organo": {
+        "nivel1": "ESTADO",
+        "nivel2": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+        "nivel3": "DIRECCIÓN GENERAL DE EVALUACIÓN Y COOPERACIÓN TERRITORIAL"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "942229",
+      "fechaRecepcion": "2026-11-16",
+      "instrumentos": [
+        {
+          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+        }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 106200,
+      "mrr": false,
+      "descripcion": "Resolución de la Secretaría de Estado de Educación, de 3 de noviembre de 2026, por la que se convocan plazas de asistencia a eventos de formación dentro del marco de la acción eTwinning para el año 2027.",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+        {
+          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+        }
+      ],
+      "sectores": [
+        {
+          "descripcion": "EDUCACIÓN",
+          "codigo": "Q"
+        }
+      ],
+      "regiones": [
+        {
+          "descripcion": "ES - ESPAÑA "
+        }
+      ],
+      "descripcionFinalidad": "Educación",
+      "descripcionBasesReguladoras": "Orden ECI/1305/2005, de 20 de abril (BOE de 12 de mayo), de bases reguladoras de la concesión de subvenciones públicas en régimen de concurrencia competitiva",
+      "urlBasesReguladoras": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2005-7751",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "Primer día hábil siguiente a la publicación de este extracto en el BOE",
+      "textFin": "15 días naturales a partir del primer día hábil siguiente a la publicación en el BOE",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+        {
+          "id": 1556075,
+          "descripcion": "Documento de la convocatoria en español",
+          "nombreFic": "ConvEventos2027.pdf",
+          "long": 362669,
+          "datMod": "2026-11-16",
+          "datPublicacion": "2026-11-16"
+        }
+      ],
+      "anuncios": [
+        {
+          "numAnuncio": 225170,
+          "titulo": "Extracto de la Resolución de la Secretaría de Estado de Educación, de 3 de noviembre de 2026, por la que se convocan plazas de asistencia a eventos de formación dentro del marco de la acción eTwinning para el año 2027 que se celebrarán en los países participantes en el programa y que están dirigidos a profesorado de centros públicos y privados que impartan docencia de enseñanzas oficiales no universitarias.",
+          "tituloLeng": null,
+          "texto": "<p>Primero. Beneficiarios: </p><p>Tener un registro validado en eTwinning a fecha de publicación de esta convocatoria. </p><p>Ser docente en activo en centros de enseñanza sostenidos con fondos públicos o privados de cualquiera de las especialidades de las enseñanzas regladas del sistema educativo español de nivel no universitario. </p><p>Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social. </p><p>No haber asistido a eventos de formación subvencionados presenciales en las tres últimas convocatorias de eventos eTwinning . (Resolución de la Secretaría de Estado de Educación por la que se convocan plazas de asistencia a eventos de formación dentro del marco de la acción eTwinning para el año 2026 y Resolución de la Secretaría de Estado de Educación por la que se convocan plazas de asistencia a eventos de formación dentro del marco de la acción eTwinning para el año 2025, Resolución de la Secretaría de Estado de Educación por la que se convocan plazas de asistencia a eventos de formación dentro del marco de la acción eTwinning para el año 2024, 1ªEdición). Sin perjuicio de que las personas asistentes a la 2.ª edición de la convocatoria 2024 (Conferencia Nacional eTwinning) puedan participar en la presente convocatoria.  </p><p>Como requisitos específicos para solicitar los eventos eTwinning, los solicitantes deberán cumplir con los requisitos específicos del mismo, recogidos en el Anexo I de la Convocatoria, tanto en lo referente a la competencia lingüística como al perfil profesional, tal y como se establece a continuación: </p><p>-Competencia lingüística: Para aquellos eventos en los que se requiera una lengua extranjera, se deberá acreditar, salvo que se indique otro, un nivel de competencia lingüística equivalente, al menos,  al nivel B2 del Marco Común Europeo de Referencia las Lenguas. Para la acreditación del nivel de idiomas se seguirá lo establecido en el Anexo III de la convocatoria, donde se especifican equivalencias en caso de no poder aportar dicha acreditación. </p><p>Perfil profesional: Se deberán cumplir los requisitos de perfil profesional requeridos por los organizadores para cada evento de formación. </p><p>Trayectoria en el programa eTwinning, distinguiendo el perfil de usuario principiante y embajador en eTwinning , considerándose principiante aquellos docentes que no hayan obtenido Sello de Calidad Nacional eTwinning. </p><p> </p><p>Segundo. Objeto: </p><p> </p><p>Se convocan, en régimen de concurrencia competitiva, 72 plazas para la asistencia a varios eventos de formación para el año 2027 dentro del marco de la acción eTwinning en los países participantes en el programa, para profesorado en activo en centros docentes sostenidos con fondos públicos o privados de cualquiera de las especialidades de las enseñanzas oficiales no universitarias durante el curso 2026/2027. </p><p> </p><p>Tercero. Bases Reguladoras: </p><p>Orden ECI/1305/2005, de 20 de abril (BOE de 12 de mayo), de bases reguladoras de la concesión de subvenciones públicas en régimen de concurrencia competitiva. </p><p> </p><p>Cuarto. Cuantía: </p><p> </p><p>La cuantía máxima destinada será de 106.200,00 euros para 2027.  </p><p> </p><p>Quinto. Plazo de presentación de solicitudes:  </p><p>El plazo de presentación de solicitudes y documentación acreditativa será de 15 días naturales, contados a partir del primer día hábil siguiente a la publicación del extracto de la presente Resolución en el BOE.  </p><p> </p><p>Sexto. Otros datos:  </p><p>Al profesorado asistente a los eventos se les expedirá, una vez finalizados los mismos y justificada su participación, un certificado por el número de horas de formación correspondientes al evento en el que han participado, siempre que reúnan los requisitos establecidos en dicha Orden. </p><p> </p>",
+          "textoLeng": null,
+          "url": "http://www.boe.es/diario_boe/verifica.php?acc=Verificar&c=BOE-B-2026-37836",
+          "cve": "BOE-B-2026-37836",
+          "desDiarioOficial": "BOE. BOLETÍN OFICIAL DEL ESTADO",
+          "datPublicacion": "2026-11-17"
+        }
+      ],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "estudios"
+    },
     {
       "id": 1152008,
       "organo": {
@@ -67,658 +843,8 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1151138,
-      "organo": {
-        "nivel1": "OTROS",
-        "nivel2": "CÁMARA DE COMERCIO DE ALMERÍA",
-        "nivel3": null
-      },
-      "sedeElectronica": "https://sede.camara.es/sede/almeria",
-      "codigoBDNS": "949577",
-      "fechaRecepcion": "2026-12-17",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 7763.91,
-      "mrr": false,
-      "descripcion": "Convocatoria Pyme Global 2027 FE ISM para empresas de la demarcación de Almería",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
-          "codigo": "A"
-        },
-        {
-          "descripcion": "HOSTELERÍA",
-          "codigo": "I"
-        },
-        {
-          "descripcion": "INDUSTRIA MANUFACTURERA",
-          "codigo": "C"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES611 - Almería"
-        }
-      ],
-      "descripcionFinalidad": "Otras actuaciones de carácter económico",
-      "descripcionBasesReguladoras": "La presente convocatoria tiene por objeto conceder ayudas para los gastos de viaje y alojamiento de las pymes de la demarcación de la Cámara de Comercio de Almería que participen en el Pabellón España ICEX en la feria ISM",
-      "urlBasesReguladoras": "https://camaradealmeria.com/categorias-de-la-camara/internacional/",
-      "sePublicaDiarioOficial": true,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-12-23",
-      "fechaFinSolicitud": "2027-01-08",
-      "textInicio": "Al día siguiente de la publicación del extracto en el BOP a las 9:00",
-      "textFin": null,
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [
-        {
-          "descripcion": "FEDER - FONDO EUROPEO DE DESARROLLO REGIONAL"
-        }
-      ],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1580493,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "Convo PYME GLOBAL ISM.pdf",
-          "long": 502272,
-          "datMod": "2026-12-21",
-          "datPublicacion": "2026-12-21"
-        },
-        {
-          "id": 1578655,
-          "descripcion": "Anexo II_Declaración responsable empresa Pyme Global",
-          "nombreFic": "Anexo II_Declaración responsable empresa Pyme Global.pdf",
-          "long": 466894,
-          "datMod": "2026-12-17",
-          "datPublicacion": "2026-12-17"
-        },
-        {
-          "id": 1578656,
-          "descripcion": "Anexo III_Modelo_de_Solicitud_admisión_segundo_participante",
-          "nombreFic": "Anexo III_Modelo_de_Solicitud_admisión_segundo_participante.pdf",
-          "long": 1167600,
-          "datMod": "2026-12-17",
-          "datPublicacion": "2026-12-17"
-        },
-        {
-          "id": 1578654,
-          "descripcion": "Anexo I_Tipologia Gastos Elegibles y Justificación empresa beneficiaria",
-          "nombreFic": "Anexo I_Tipologia Gastos Elegibles y Justificación empresa beneficiaria.pdf",
-          "long": 421088,
-          "datMod": "2026-12-17",
-          "datPublicacion": "2026-12-17"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1150837,
-      "organo": {
-        "nivel1": "OTROS",
-        "nivel2": "CÁMARA DE COMERCIO DE ALMERÍA",
-        "nivel3": null
-      },
-      "sedeElectronica": "https://sede.camara.es/sede/almeria",
-      "codigoBDNS": "949276",
-      "fechaRecepcion": "2026-12-16",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 8107.2,
-      "mrr": false,
-      "descripcion": "Convocatoria Pyme Global 2027 Visita feria Fruit Logistica Berlín (Alemania) para empresas de la demarcación de Almería",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
-          "codigo": "A"
-        },
-        {
-          "descripcion": "CONSTRUCCIÓN",
-          "codigo": "F"
-        },
-        {
-          "descripcion": "INDUSTRIA MANUFACTURERA",
-          "codigo": "C"
-        },
-        {
-          "descripcion": "INDUSTRIAS EXTRACTIVAS",
-          "codigo": "B"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES611 - Almería"
-        }
-      ],
-      "descripcionFinalidad": "Otras actuaciones de carácter económico",
-      "descripcionBasesReguladoras": "Convocatoria Pyme Global 2027 Visita feria Fruit Logistica Berlín (Alemania) para empresas de la demarcación de Almería",
-      "urlBasesReguladoras": "https://camaradealmeria.com/categorias-de-la-camara/internacional/",
-      "sePublicaDiarioOficial": true,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-12-23",
-      "fechaFinSolicitud": "2027-01-08",
-      "textInicio": "9:00 del día hábil siguiente de la publicación del extracto de la convocatoria en el BOP",
-      "textFin": "8 de enero de 2027",
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [
-        {
-          "descripcion": "FEDER - FONDO EUROPEO DE DESARROLLO REGIONAL"
-        }
-      ],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1577854,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "Convo PG VF FRUIT LOGISTICA 27.pdf",
-          "long": 477812,
-          "datMod": "2026-12-16",
-          "datPublicacion": "2026-12-16"
-        },
-        {
-          "id": 1577860,
-          "descripcion": "Anexo III_Modelo_de_Solicitud_admisión_segundo_participante",
-          "nombreFic": "Anexo III_Modelo_de_Solicitud_admisión_segundo_participante.pdf",
-          "long": 1167500,
-          "datMod": "2026-12-16",
-          "datPublicacion": "2026-12-16"
-        },
-        {
-          "id": 1577858,
-          "descripcion": "Anexo II_Declaración responsable empresa Pyme Global",
-          "nombreFic": "Anexo II_Declaración responsable empresa Pyme Global.pdf",
-          "long": 466928,
-          "datMod": "2026-12-16",
-          "datPublicacion": "2026-12-16"
-        },
-        {
-          "id": 1577857,
-          "descripcion": "Anexo I_Tipologia Gastos Elegibles y Justificación empresa beneficiaria",
-          "nombreFic": "Anexo I_Tipologia Gastos Elegibles y Justificación empresa beneficiaria.pdf",
-          "long": 429427,
-          "datMod": "2026-12-16",
-          "datPublicacion": "2026-12-16"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1139551,
-      "organo": {
-        "nivel1": "LOCAL",
-        "nivel2": "DIPUTACIÓN PROV. DE JAÉN",
-        "nivel3": "DIPUTACIÓN PROVINCIAL DE JAÉN"
-      },
-      "sedeElectronica": "https://sede.dipujaen.es/",
-      "codigoBDNS": "937990",
-      "fechaRecepcion": "2026-10-26",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 120000,
-      "mrr": false,
-      "descripcion": "CONVOCATORIA DE SUBVENCIONES PARA EL FOMENTO DEL EMPRENDIMIENTO JUVENIL MEDIANTE LA CREACIÓN DE EMPRESAS EN EL MARCO DE LA ESTRATEGIA DE DESARROLLO TERRITORIAL INTEGRADA DE LA COMARCA DE LA SIERRA DE SEGURA",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "Servicios personales",
-          "codigo": "96"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES616 - Jaén"
-        }
-      ],
-      "descripcionFinalidad": "Comercio, Turismo y Pymes",
-      "descripcionBasesReguladoras": "BASES DE EJECUCION DEL PRESUPUESTO 2026",
-      "urlBasesReguladoras": "https://www.dipujaen.es/export/files/transparencia/presupuesto2026/presupuestos2026.html",
-      "sePublicaDiarioOficial": true,
-      "abierto": false,
-      "fechaInicioSolicitud": null,
-      "fechaFinSolicitud": "2027-02-01",
-      "textInicio": "Día siguiente de la publicación del extracto en el BOP",
-      "textFin": null,
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [],
-      "reglamento": null,
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1578766,
-          "descripcion": "Texto en castellano de la convocatoria",
-          "nombreFic": "RESOLUCION_CONVOCATORIA_DE_SUBVENCIONES_PARA_EL_FOM__DIP_179_RS002CYR.pdf",
-          "long": 416342,
-          "datMod": "2026-12-17",
-          "datPublicacion": "2026-12-17"
-        }
-      ],
-      "anuncios": [
-        {
-          "numAnuncio": 223799,
-          "titulo": "Extracto convocatoria subvenciones destinadas a fomentar el emprendimiento juvenil mediante la financiación de proyectos de inversión en inmovilizado material necesarios para la creación y puesta en marcha de nuevas iniciativas empresariales promovidas por personas jóvenes",
-          "tituloLeng": null,
-          "texto": "<p>CONVOCATORIA DE SUBVENCIONES PARA EL FOMENTO DEL EMPRENDIMIENTO JUVENIL MEDIANTE LA CREACIÓN DE EMPRESAS EN EL MARCO DE LA ESTRATEGIA DE DESARROLLO TERRITORIAL INTEGRADA DE LA COMARCA DE LA SIERRA DE SEGURA</p><p>Primero. Objeto </p><p>\tConcesión de subvenciones, en régimen de concurrencia competitiva, destinadas a fomentar el emprendimiento juvenil mediante la financiación de proyectos de inversión en inmovilizado material necesarios para la creación y puesta en marcha de nuevas iniciativas empresariales promovidas por personas jóvenes pertenecientes a la comarca de la Sierra de Segura, cuya actividad empresarial se desarrolle y tenga su implantación efectiva en alguno de los municipios de esta Comarca y que se integren en las acciones de los proyectos tractores definidos en la Estrategia de Desarrollo Territorial Integrada.</p><p>\tQuedan excluidas de la presente convocatoria, las actividades correspondientes a los sectores y supuestos expresamente excluidos por el artículo 1 del Reglamento (UE) 2023/2831, entre ellos determinados supuestos relativos a la producción primaria de productos agrícolas y de la pesca y acuicultura, determinadas actividades de transformación y comercialización de productos agrícolas y pesqueros, ayudas directamente vinculadas a la exportación y ayudas condicionadas al uso de productos o servicios nacionales frente a importados.</p><p>Segundo. Beneficiarios</p><p>\tTendrán la condición de beneficiarios de estas subvenciones, las personas físicas o jurídicas que promuevan iniciativas empresariales ubicadas en la comarca de la Sierra de Segura de nueva creación que cumplan los siguientes requisitos:</p><p>     a) Personas físicas:</p><p></p><p>1) Haber iniciado una actividad económica con su correspondiente alta en el Régimen Especial de Trabajadores Autónomos o en aquel que legal o estatutariamente le corresponda, con fecha de alta a partir del 1 de abril de 2026 y anterior a la fecha de presentación de la solicitud de subvención. No haber ejercido una actividad económica como autónomo en los tres meses anteriores al alta referida.</p><p></p><p>2) Tener menos de 35 años a fecha de la solicitud.</p><p></p><p>3) Estar empadronado en algún municipio de la comarca de la Sierra de Segura.</p><p></p><p>4) Tener el domicilio de la actividad radicado en la comarca de la Sierra de Segura.</p><p></p><p>     b) Personas jurídicas:  </p><p>     </p><p>1) Que el 75% del capital esté a nombre de personas físicas que cumplan los criterios 1 al 4 del punto a) anterior o en las que sean titulares como mínimo del 51% del capital y representen no menos del 50% del número de socios.</p><p> </p><p>2) Que se hayan inscrito en el Registro Mercantil o el que corresponda por su naturaleza a partir del 1 de abril de 2026 y antes de la fecha de presentación de solicitud de subvención.</p><p> </p><p>3) Que tengan establecido su domicilio social, domicilio fiscal y el de la actividad en un municipio de la comarca de la Sierra de Segura.</p><p>Exclusiones</p><p>\tNo podrán solicitar estas subvenciones las agrupaciones de personas físicas o jurídicas, las comunidades de bienes, las sociedades civiles o cualquier otro tipo de unidad económica o patrimonio separado, carentes de personalidad jurídica propia ni aquellas personas dadas de alta en el RETA como familiar colaborador de un empresario autónomo.</p><p></p><p>Tercero. Bases reguladoras</p><p>      Bases de la Convocatoria de subvenciones del Área de Agricultura, Ganadería, Medio Ambiente y Cambio Climático de la Diputación Provincial de Jaén para el fomento del emprendimiento juvenil mediante la creación de empresas en el marco de la Estrategia de Desarrollo Territorial Integrada de la comarca de la Sierra de Segura (Resolución de la Sra. Diputada Delegada del Área de Agricultura, Ganadería, Medio Ambiente y Cambio Climático núm. 447, de 21-10-2026).</p><p>      https://www.dipujaen.es/conoce-diputacion/areas-organismos-empresas/areaD/subvenciones/subvenciones-2026/</p><p>      </p><p>Bases de Ejecución del Presupuesto de la Diputación Provincial de Jaén 2026 (BOP. núm. 248, de 30-12-2025).</p><p></p><p> Cuarto. Cuantía</p><p>\tEl importe destinado al otorgamiento de las subvenciones para la realización de las actuaciones previstas en esta convocatoria asciende a 120.000,00 ¿.</p><p>\tLa cuantía de las subvenciones consistirá en un porcentaje del coste final de los gastos subvencionables, a cuyo efecto se tomará en cuenta el presupuesto de la actividad presentado por el solicitante o sus modificaciones posteriores, como referencia para su determinación, excluido el IVA.</p><p>\tSe establece como límite de la subvención hasta el 50% del total del proyecto, con un límite máximo por empresa 12.000,00 ¿. </p><p></p><p>Quinto. Plazo de presentación de solicitudes</p><p>El plazo de presentación de las solicitudes de subvención contenidas en esta convocatoria se extenderá hasta el 31/12/2026 a contar desde el día siguiente a la fecha de publicación en el Boletín Provincial de la Provincia del extracto de la misma enviado por la Base de Datos Nacional de Subvenciones, sin perjuicio de su inserción en la página web de la Diputación Provincial.</p><p>https://sede.dipujaen.es/AyudaSubvenciones</p><p>Sexto. Otros datos de interés</p><p>Actuaciones subvencionables:</p><p>\tLa ejecución del proyecto de inversión a subvencionar se extenderá desde el día 1 de abril de 2026 hasta 6 meses después de la publicación en el BOP de la resolución definitiva.  </p><p>\tLos gastos subvencionables serán de naturaleza inventariable y consistirán en la adquisición del inmovilizado necesario para la realización de  la actividad de empresa. A efectos de esta convocatoria no se podrán subvencionar los suministros (electricidad, agua, teléfono, gas,¿), los consumibles, elementos decorativos u ornamentales, gastos en publicidad,¿ o cualquier otro tipo de gasto que no sea indudablemente necesario para la realización de dicha actividad.</p><p>\tSe tratará de inversiones en elementos nuevos, directamente relacionadas con la actividad, que no se hallen cedidos a terceros, con o sin contraprestación, y que no hayan sido fabricados por la propia empresa solicitante. Cuando el importe del gasto subvencionable supere las cuantías establecidas en la ley de Contratos del Sector Público para el contrato menor, habrá de estar a lo establecido en el artículo 31.3 LGS y 23.e) de la convocatoria. </p><p>\tEn ningún caso se reconocerán como subvencionables, la adquisición de software, la creación de páginas web, adquisición o acceso a bases de datos y/o licencias de uso, los gastos ocasionados con motivo del establecimiento, las marcas, cabeceras de periódicos o revistas, los sellos o denominaciones editoriales, las listas de clientes u otras partidas similares.</p><p>\tLos beneficiarios de las subvenciones establecidas en esta convocatoria deberán mantener las inversiones objeto de financiación durante al menos 36 meses desde la concesión. Se considerará cumplida esta condición en el caso de que los bienes en los que se materialice la inversión sean sustituidos por otros de la misma naturaleza y destino, no pudiendo obtener para esta nueva adquisición ningún tipo de ayuda financiera del Área de Agricultura, Ganadería, Medio Ambiente y Cambio Climático de la Diputación Provincial de Jaén.</p><p>Compatibilidad:</p><p>\tLas subvenciones que se otorguen al amparo de la presente convocatoria serán compatibles  con otras subvenciones, ayudas, ingresos o recursos para la misma finalidad, procedentes de cualesquiera Administraciones o entes públicos o privados, nacionales, de la Unión Europea o de organismos internacionales,  siempre que el conjunto de todas las subvenciones no superen el coste total de las actuaciones. </p><p>     Estas ayudas se someten al  REGLAMENTO (UE) 2023/2831 DE LA COMISIÓN de 13 de diciembre de 2023, relativo a la aplicación de los arts. 107 y 108 del Tratado de Funcionamiento de la Unión Europea a las ayudas de mínimis, según el cual el total de ayudas de mínimis concedidas a una única empresa no podrá exceder de 300.000,00 ¿ durante el ejercicio fiscal en curso y los dos ejercicios fiscales anteriores (2024, 2025 y 2026).</p><p>Documentación:</p><p>\tLa prevista en el art.10 de la Convocatoria.</p><p>Criterios de valoración:</p><p>\tSe contienen en el artículo 15 de la convocatoria</p><p>Forma de pago:</p><p>      La subvención se hará efectiva en un único pago, previa justificación por el beneficiario de la realización del proyecto para el que se le concedió la subvención, en los términos previstos en esta convocatoria y en el artículo 41.28 de las Bases de Ejecución del Presupuesto de la Diputación Provincial para el ejercicio 2026. </p><p>Forma de justificación:</p><p>\tSerá necesario presentar la documentación señalada en el art. 23 de la Convocatoria.</p><p>Plazo máximo de justificación:</p><p>\tEl plazo para la presentación de la documentación justificativa es de 3 meses a contar desde el día siguiente al de finalización del plazo de ejecución señalado en el artículo 4 de la convocatoria.</p><p></p><p></p><p></p><p></p><p></p><p></p><p> </p><p></p><p></p><p></p><p></p><p></p><p></p><p></p>",
-          "textoLeng": null,
-          "url": "http://bop.dipujaen.es/validaCVE?cve=BOP-2026-5046",
-          "cve": "BOP-2026-5046",
-          "desDiarioOficial": "B.O.P. DE JAÉN",
-          "datPublicacion": "2026-10-28"
-        }
-      ],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1134235,
-      "organo": {
-        "nivel1": "OTROS",
-        "nivel2": "CÁMARA DE COMERCIO DE MOTRIL",
-        "nivel3": null
-      },
-      "sedeElectronica": "https://sede.camara.es/sede/motril",
-      "codigoBDNS": "932674",
-      "fechaRecepcion": "2026-09-30",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 16964,
-      "mrr": false,
-      "descripcion": "Convocatorias de ayudas económicas destinadas al fomento del empleo. Ayudas a la contratación. Anualidad 2026. Programa Talento Joven.",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES",
-          "codigo": "O"
-        },
-        {
-          "descripcion": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO",
-          "codigo": "S"
-        },
-        {
-          "descripcion": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS",
-          "codigo": "J"
-        },
-        {
-          "descripcion": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO",
-          "codigo": "U"
-        },
-        {
-          "descripcion": "ACTIVIDADES FINANCIERAS Y DE SEGUROS",
-          "codigo": "L"
-        },
-        {
-          "descripcion": "ACTIVIDADES INMOBILIARIAS",
-          "codigo": "M"
-        },
-        {
-          "descripcion": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS",
-          "codigo": "N"
-        },
-        {
-          "descripcion": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES",
-          "codigo": "R"
-        },
-        {
-          "descripcion": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA",
-          "codigo": "P"
-        },
-        {
-          "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
-          "codigo": "A"
-        },
-        {
-          "descripcion": "COMERCIO AL POR MAYOR Y AL POR MENOR",
-          "codigo": "G"
-        },
-        {
-          "descripcion": "CONSTRUCCIÓN",
-          "codigo": "F"
-        },
-        {
-          "descripcion": "EDUCACIÓN",
-          "codigo": "Q"
-        },
-        {
-          "descripcion": "HOSTELERÍA",
-          "codigo": "I"
-        },
-        {
-          "descripcion": "INDUSTRIA MANUFACTURERA",
-          "codigo": "C"
-        },
-        {
-          "descripcion": "INDUSTRIAS EXTRACTIVAS",
-          "codigo": "B"
-        },
-        {
-          "descripcion": "ORGANISMOS EXTRATERRITORIALES",
-          "codigo": "V"
-        },
-        {
-          "descripcion": "OTROS SERVICIOS",
-          "codigo": "T"
-        },
-        {
-          "descripcion": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN",
-          "codigo": "E"
-        },
-        {
-          "descripcion": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO",
-          "codigo": "D"
-        },
-        {
-          "descripcion": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN",
-          "codigo": "K"
-        },
-        {
-          "descripcion": "TRANSPORTE Y ALMACENAMIENTO",
-          "codigo": "H"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES614 - Granada"
-        }
-      ],
-      "descripcionFinalidad": "Fomento del Empleo",
-      "descripcionBasesReguladoras": "Convocatorias de ayudas económicas destinadas al fomento del empleo. Ayudas a la contratación. Anualidad 2026. Programa Talento Joven.",
-      "urlBasesReguladoras": "https://camarademotril.es/programas/talento-joven/",
-      "sePublicaDiarioOficial": true,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-10-09",
-      "fechaFinSolicitud": "2026-12-31",
-      "textInicio": "9:00 horas del día hábil siguiente a la publicación en el Boletín Oficial de la Provincia de Granada",
-      "textFin": "A las 15.00 horas del 31 de diciembre de 2026",
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [
-        {
-          "descripcion": "FSE - FONDO SOCIAL EUROPEO "
-        }
-      ],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1529896,
-          "descripcion": "Resumen documentación",
-          "nombreFic": "2026_Anexo_V_Resumen_Documentación_Justificación.pdf",
-          "long": 70625,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        },
-        {
-          "id": 1529881,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "2026_Anexo_21_Talento_Joven_Convocatoria_Ayudas_+_LOPD.pdf",
-          "long": 551635,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        },
-        {
-          "id": 1529892,
-          "descripcion": "Relación de trabajadores",
-          "nombreFic": "2026_Anexo_III_Relación_Personas_Contratadas.pdf",
-          "long": 97498,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        },
-        {
-          "id": 1529905,
-          "descripcion": "Declaración fijo discontinuo",
-          "nombreFic": "2026_Anexo_XII_Declaración_Fijos_Discontinuos.pdf",
-          "long": 186319,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        },
-        {
-          "id": 1529889,
-          "descripcion": "Declaración responsable",
-          "nombreFic": "2026_Anexo_II_Declaracion_Responsable_Minimis_Fase_Solicitud.pdf",
-          "long": 79245,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        },
-        {
-          "id": 1529897,
-          "descripcion": "Declaración responsable justificación",
-          "nombreFic": "2026_Anexo_VI_Declaración_Responsable_Minimis_Fase_Justificación.pdf",
-          "long": 139860,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        },
-        {
-          "id": 1529893,
-          "descripcion": "Declaración responsable trabajador",
-          "nombreFic": "2026_Anexo_IV_Declaracion_Responsable_Trabajador.pdf",
-          "long": 64967,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        },
-        {
-          "id": 1529900,
-          "descripcion": "Declaración C.B.",
-          "nombreFic": "2026_Anexo_VII_Declaraciones_CB_SC.pdf",
-          "long": 65089,
-          "datMod": "2026-09-30",
-          "datPublicacion": "2026-09-30"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1133318,
-      "organo": {
-        "nivel1": "ESTADO",
-        "nivel2": "MINISTERIO DE HACIENDA",
-        "nivel3": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA"
-      },
-      "sedeElectronica": null,
-      "codigoBDNS": "931757",
-      "fechaRecepcion": "2026-09-25",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 120000000,
-      "mrr": false,
-      "descripcion": "Línea de ayudas directas a empresas y profesionales del artículo 21 del Real Decreto-ley 5/2026, por fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura. Año 2026",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "GRAN EMPRESA"
-        },
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES",
-          "codigo": "O"
-        },
-        {
-          "descripcion": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO",
-          "codigo": "S"
-        },
-        {
-          "descripcion": "ACTIVIDADES DE EDICIÓN, RADIODIFUSIÓN Y PRODUCCIÓN Y DISTRIBUCIÓN DE CONTENIDOS",
-          "codigo": "J"
-        },
-        {
-          "descripcion": "ACTIVIDADES DE LOS HOGARES COMO EMPLEADORES Y COMO PRODUCTORES DE BIENES Y SERVICIOS NO DIFERENCIADOS PARA USO PROPIO",
-          "codigo": "U"
-        },
-        {
-          "descripcion": "ACTIVIDADES FINANCIERAS Y DE SEGUROS",
-          "codigo": "L"
-        },
-        {
-          "descripcion": "ACTIVIDADES INMOBILIARIAS",
-          "codigo": "M"
-        },
-        {
-          "descripcion": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS",
-          "codigo": "N"
-        },
-        {
-          "descripcion": "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES",
-          "codigo": "R"
-        },
-        {
-          "descripcion": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA",
-          "codigo": "P"
-        },
-        {
-          "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
-          "codigo": "A"
-        },
-        {
-          "descripcion": "COMERCIO AL POR MAYOR Y AL POR MENOR",
-          "codigo": "G"
-        },
-        {
-          "descripcion": "CONSTRUCCIÓN",
-          "codigo": "F"
-        },
-        {
-          "descripcion": "EDUCACIÓN",
-          "codigo": "Q"
-        },
-        {
-          "descripcion": "HOSTELERÍA",
-          "codigo": "I"
-        },
-        {
-          "descripcion": "INDUSTRIA MANUFACTURERA",
-          "codigo": "C"
-        },
-        {
-          "descripcion": "INDUSTRIAS EXTRACTIVAS",
-          "codigo": "B"
-        },
-        {
-          "descripcion": "ORGANISMOS EXTRATERRITORIALES",
-          "codigo": "V"
-        },
-        {
-          "descripcion": "OTROS SERVICIOS",
-          "codigo": "T"
-        },
-        {
-          "descripcion": "SUMINISTRO DE AGUA, ACTIVIDADES DE SANEAMIENTO, GESTIÓN DE RESIDUOS Y DESCONTAMINACIÓN",
-          "codigo": "E"
-        },
-        {
-          "descripcion": "SUMINISTRO DE ENERGIA ELECTRICA, GAS, VAPOR Y AIRE ACONDICIONADO",
-          "codigo": "D"
-        },
-        {
-          "descripcion": "TELECOMUNICACIONES, PROGRAMACIÓN INFORMÁTICA, CONSULTORÍA, INFRAESTRUCTURA INFORMÁTICA Y OTROS SERVICIOS DE INFORMACIÓN",
-          "codigo": "K"
-        },
-        {
-          "descripcion": "TRANSPORTE Y ALMACENAMIENTO",
-          "codigo": "H"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES43 - EXTREMADURA"
-        },
-        {
-          "descripcion": "ES61 - ANDALUCIA"
-        }
-      ],
-      "descripcionFinalidad": "Otras actuaciones de carácter económico",
-      "descripcionBasesReguladoras": "Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura",
-      "urlBasesReguladoras": "https://www.boe.es/eli/es/rdl/2026/02/17/5",
-      "sePublicaDiarioOficial": false,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-02-20",
-      "fechaFinSolicitud": "2030-02-20",
-      "textInicio": null,
-      "textFin": null,
-      "ayudaEstado": "SA.122722",
-      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.122722",
-      "fondos": [],
-      "reglamento": null,
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1527372,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "BOE-A-2026-3810-consolidado.pdf",
-          "long": 632569,
-          "datMod": "2026-09-25",
-          "datPublicacion": "2026-09-25"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
       "id": 1151913,
@@ -789,7 +915,8 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
       "id": 1151912,
@@ -860,7 +987,8 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
       "id": 1151911,
@@ -931,7 +1059,8 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
       "id": 1151910,
@@ -1002,7 +1131,8 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
       "id": 1151909,
@@ -1073,7 +1203,8 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
       "id": 1151908,
@@ -1144,7 +1275,8 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
       "id": 1151907,
@@ -1215,27 +1347,28 @@
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
-      "id": 1151412,
+      "id": 1151427,
       "organo": {
-        "nivel1": "AUTONOMICA",
-        "nivel2": "ANDALUCÍA",
-        "nivel3": "AGENCIA ANDALUZA DE INSTITUCIONES CULTURALES"
+        "nivel1": "ESTADO",
+        "nivel2": "MINISTERIO DE HACIENDA",
+        "nivel3": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA"
       },
       "sedeElectronica": null,
-      "codigoBDNS": "949851",
+      "codigoBDNS": "949866",
       "fechaRecepcion": "2026-12-18",
       "instrumentos": [
         {
           "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
         }
       ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 250000,
+      "tipoConvocatoria": "Concesión directa - instrumental",
+      "presupuestoTotal": 50000,
       "mrr": false,
-      "descripcion": "Resolución de 17 de diciembre de 2026. Línea 4.c)",
+      "descripcion": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes ante los daños causados por la (DANA) entre el 28/10 y 04/11 de 2024. COMUNIDADES DE BIENES. Pesca. Año 2025",
       "descripcionLeng": null,
       "tiposBeneficiarios": [
         {
@@ -1244,144 +1377,59 @@
       ],
       "sectores": [
         {
-          "descripcion": "Actividades de creación artística y artes escénicas",
-          "codigo": "90"
+          "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
+          "codigo": "A"
         }
       ],
       "regiones": [
+        {
+          "descripcion": "ES42 - CASTILLA LA MANCHA"
+        },
+        {
+          "descripcion": "ES52 - COMUNIDAD VALENCIANA"
+        },
         {
           "descripcion": "ES61 - ANDALUCIA"
         }
       ],
-      "descripcionFinalidad": "Cultura",
-      "descripcionBasesReguladoras": "Orden de 23 de abril de 2026, por la que se aprueban las bases reguladoras para la concesión de subvenciones, en régimen de concurrencia competitiva, para la promoción del teatro, la danza y el circo en Andalucía.",
-      "urlBasesReguladoras": "https://juntadeandalucia.es/boja/2026/82/2",
-      "sePublicaDiarioOficial": true,
+      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
+      "descripcionBasesReguladoras": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la (DANA) en diferentes municipios entre 28/10 y 04/11 de 2024",
+      "urlBasesReguladoras": "boe-a-2026-2547",
+      "sePublicaDiarioOficial": false,
       "abierto": false,
-      "fechaInicioSolicitud": "2027-01-15",
-      "fechaFinSolicitud": "2027-02-04",
-      "textInicio": "A partir del 15 de enero de 2027",
-      "textFin": "15 días hábiles posteriores",
-      "ayudaEstado": "SA.123386",
-      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.123386",
-      "fondos": [],
-      "reglamento": {
-        "descripcion": "REG (UE) 651/2014, DE 17 DE JUNIO, de exención de notificación",
-        "orden": null
-      },
-      "objetivos": [
-        {
-          "descripcion": "ART. 53 AYUDAS A LA CULTURA Y LA CONSERVACIÓN DEL PATRIMONIO"
-        }
-      ],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1579290,
-          "descripcion": "Texto en castellano de la convocatoria",
-          "nombreFic": "TextoConvocatoria.pdf",
-          "long": 1186355,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1152487,
-      "organo": {
-        "nivel1": "ESTADO",
-        "nivel2": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
-        "nivel3": "SECRETARÍA GENERAL DE AGENDA URBANA, VIVIENDA Y ARQUITECTURA"
-      },
-      "sedeElectronica": "https://mivau.sede.gob.es/procedimiento/portada?idProc=131986",
-      "codigoBDNS": "950926",
-      "fechaRecepcion": "2026-12-22",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 90000,
-      "mrr": false,
-      "descripcion": "Resolución de 22 de diciembre de 2026 de la Secretaría de Estado de Vivienda y Agenda Urbana por la que se convocan los premios de la Casa de la Arquitectura correspondientes al año 2027.",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "GRAN EMPRESA"
-        },
-        {
-          "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-        },
-        {
-          "descripcion": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-        },
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "Actividades de museos, colecciones de arte, sitios históricos y monumentos",
-          "codigo": "91.2"
-        },
-        {
-          "descripcion": "Servicios técnicos de arquitectura e ingeniería y otras actividades relacionadas con el asesoramiento técnico",
-          "codigo": "71.1"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES - ESPAÑA "
-        }
-      ],
-      "descripcionFinalidad": "Cultura",
-      "descripcionBasesReguladoras": "Orden VAU/1186/2024, de 21 de octubre, por la que se establecen las bases reguladoras de los premios de la Casa de la Arquitectura.",
-      "urlBasesReguladoras": "https://www.boe.es/eli/es/o/2024/10/21/vau1186",
-      "sePublicaDiarioOficial": true,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-12-28",
-      "fechaFinSolicitud": "2027-02-09",
-      "textInicio": "28/12/2026",
-      "textFin": "09/02/2027",
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "04-02-2026",
+      "textFin": "26-02-2026",
+      "ayudaEstado": "SA.117174",
+      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.117174",
       "fondos": [],
       "reglamento": null,
       "objetivos": [],
       "sectoresProductos": [],
       "documentos": [
         {
-          "id": 1581811,
+          "id": 1579310,
           "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "report_Convocatoria premios LCA 2027.pdf",
-          "long": 293035,
-          "datMod": "2026-12-22",
-          "datPublicacion": "2026-12-22"
-        },
-        {
-          "id": 1581981,
-          "descripcion": "ANEXO I. Declaración de conocimiento y conformidad de las personas autoras con la presentación de la candidatura y con la designación de la persona titular beneficiaria.",
-          "nombreFic": "ANEXO I Convocatoria Premios LCA 2027 rellenable.pdf",
-          "long": 246863,
-          "datMod": "2026-12-22",
-          "datPublicacion": "2026-12-22"
+          "nombreFic": "BOE-A-2026-2547 (COMUNIDADES DE BIENES).pdf",
+          "long": 18390854,
+          "datMod": "2026-12-18",
+          "datPublicacion": "2026-12-18"
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     },
     {
-      "id": 1151534,
+      "id": 1151418,
       "organo": {
         "nivel1": "ESTADO",
-        "nivel2": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-        "nivel3": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E."
+        "nivel2": "MINISTERIO DE HACIENDA",
+        "nivel3": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA"
       },
       "sedeElectronica": null,
-      "codigoBDNS": "949973",
+      "codigoBDNS": "949857",
       "fechaRecepcion": "2026-12-18",
       "instrumentos": [
         {
@@ -1389,9 +1437,9 @@
         }
       ],
       "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 21000,
+      "presupuestoTotal": 137515,
       "mrr": false,
-      "descripcion": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria_Asociación DJAZAGRO 2027 Argel del 12 al 15 de abril de 2027",
+      "descripcion": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes ante los daños causados por la (DANA) entre el 28/10 y 4/11 2024. COMUNIDADES DE BIENES. Agricultura. Año 2025",
       "descripcionLeng": null,
       "tiposBeneficiarios": [
         {
@@ -1400,377 +1448,49 @@
       ],
       "sectores": [
         {
-          "descripcion": "Fabricación de maquinaria y equipo n.c.o.p.",
-          "codigo": "28"
+          "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
+          "codigo": "A"
         }
       ],
       "regiones": [
         {
-          "descripcion": "ES - ESPAÑA "
+          "descripcion": "ES42 - CASTILLA LA MANCHA"
+        },
+        {
+          "descripcion": "ES52 - COMUNIDAD VALENCIANA"
+        },
+        {
+          "descripcion": "ES61 - ANDALUCIA"
         }
       ],
-      "descripcionFinalidad": "Comercio, Turismo y Pymes",
-      "descripcionBasesReguladoras": "Procedimiento para la concesión de ayudas dinerarias sin contraprestación realizadas por la Entidad Pública Empresarial ICEX España Exportación e Inversiones, E.P.E.",
-      "urlBasesReguladoras": "https://www.icex.es/content/dam/icex/asset-generales/documentos/servicios/ayuda-y-financiacion/ayudas-icex/ayudas-a-entidades-colaboradoras-y-empresas/normativa/2025/normativa-concesion-ayudas-icex-empresas.pdf",
+      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
+      "descripcionBasesReguladoras": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la (DANA) en diferentes municipios entre 28/10 y 04/11 de 2024.",
+      "urlBasesReguladoras": "boe-a-2026-2547",
       "sePublicaDiarioOficial": false,
       "abierto": false,
-      "fechaInicioSolicitud": "2026-12-18",
-      "fechaFinSolicitud": "2027-02-26",
-      "textInicio": null,
-      "textFin": null,
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "04-02-2026",
+      "textFin": "26-02-2026",
+      "ayudaEstado": "SA.117172",
+      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.117172",
       "fondos": [],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
+      "reglamento": null,
       "objetivos": [],
       "sectoresProductos": [],
       "documentos": [
         {
-          "id": 1579521,
+          "id": 1579296,
           "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "DJAZAGRO 2027 ARGELIA.pdf",
-          "long": 448970,
+          "nombreFic": "BOE-A-2026-2547 (COMUNIDADES DE BIENES).pdf",
+          "long": 18390854,
           "datMod": "2026-12-18",
           "datPublicacion": "2026-12-18"
         }
       ],
       "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1151525,
-      "organo": {
-        "nivel1": "ESTADO",
-        "nivel2": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-        "nivel3": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E."
-      },
-      "sedeElectronica": null,
-      "codigoBDNS": "949964",
-      "fechaRecepcion": "2026-12-18",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 38000,
-      "mrr": false,
-      "descripcion": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria_Asociación AGRITECHNICA ASIA Y HORTEX Ho Chi Mihn del 17 al 19 de marzo 2027",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "Actividades asociativas",
-          "codigo": "94"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES - ESPAÑA "
-        }
-      ],
-      "descripcionFinalidad": "Comercio, Turismo y Pymes",
-      "descripcionBasesReguladoras": "Procedimiento para la concesión de ayudas dinerarias sin contraprestación realizadas por la Entidad Pública Empresarial ICEX España Exportación e Inversiones, E.P.E.",
-      "urlBasesReguladoras": "https://www.icex.es/content/dam/icex/asset-generales/documentos/servicios/ayuda-y-financiacion/ayudas-icex/ayudas-a-entidades-colaboradoras-y-empresas/normativa/2025/normativa-concesion-ayudas-icex-empresas.pdf",
-      "sePublicaDiarioOficial": false,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-12-18",
-      "fechaFinSolicitud": "2027-02-17",
-      "textInicio": null,
-      "textFin": null,
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1579506,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "FA AGRITECHNICA ASIA HORTEX 2027 VIETNAM.pdf",
-          "long": 399078,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1151501,
-      "organo": {
-        "nivel1": "ESTADO",
-        "nivel2": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-        "nivel3": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E."
-      },
-      "sedeElectronica": null,
-      "codigoBDNS": "949940",
-      "fechaRecepcion": "2026-12-18",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 6200,
-      "mrr": false,
-      "descripcion": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA Internacional del Libro de Buenos Aires del 20 de abril al 10 de mayo 2027",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "Edición de libros, periódicos y otras actividades editoriales, excepto la edición de programas informáticos",
-          "codigo": "58.1"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES - ESPAÑA "
-        }
-      ],
-      "descripcionFinalidad": "Comercio, Turismo y Pymes",
-      "descripcionBasesReguladoras": "Procedimiento para la concesión de ayudas dinerarias sin contraprestación realizadas por la Entidad Pública Empresarial ICEX España Exportación e Inversiones, E.P.E.",
-      "urlBasesReguladoras": "https://www.icex.es/content/dam/icex/asset-generales/documentos/servicios/ayuda-y-financiacion/ayudas-icex/ayudas-a-entidades-colaboradoras-y-empresas/normativa/2025/normativa-concesion-ayudas-icex-empresas.pdf",
-      "sePublicaDiarioOficial": false,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-12-21",
-      "fechaFinSolicitud": "2027-03-26",
-      "textInicio": null,
-      "textFin": null,
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1579454,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "12. FA LIBRO BUENOS AIRES 2027.pdf",
-          "long": 466281,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        },
-        {
-          "id": 1579460,
-          "descripcion": "Solicitud compartida",
-          "nombreFic": "12. AnexoII Participacion Compartida 2027.pdf",
-          "long": 55291,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        },
-        {
-          "id": 1579456,
-          "descripcion": "Solicitud individual",
-          "nombreFic": "12. AnexoI Participacion Individual 2027.pdf",
-          "long": 55276,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1151482,
-      "organo": {
-        "nivel1": "ESTADO",
-        "nivel2": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-        "nivel3": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E."
-      },
-      "sedeElectronica": null,
-      "codigoBDNS": "949921",
-      "fechaRecepcion": "2026-12-18",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 5200,
-      "mrr": false,
-      "descripcion": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA Internacional del Libro de Bogotá del 20 de abril al 3 mayo de 2027.",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "Edición de libros, periódicos y otras actividades editoriales, excepto la edición de programas informáticos",
-          "codigo": "58.1"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES - ESPAÑA "
-        }
-      ],
-      "descripcionFinalidad": "Comercio, Turismo y Pymes",
-      "descripcionBasesReguladoras": "Procedimiento para la concesión de ayudas dinerarias sin contraprestación realizadas por la Entidad Pública Empresarial ICEX España Exportación e Inversiones, E.P.E.",
-      "urlBasesReguladoras": "https://www.icex.es/content/dam/icex/asset-generales/documentos/servicios/ayuda-y-financiacion/ayudas-icex/ayudas-a-entidades-colaboradoras-y-empresas/normativa/2025/normativa-concesion-ayudas-icex-empresas.pdf",
-      "sePublicaDiarioOficial": false,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-12-21",
-      "fechaFinSolicitud": "2027-03-26",
-      "textInicio": null,
-      "textFin": null,
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1579426,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "11. FA LIBRO BOGOTÁ 2027.pdf",
-          "long": 411416,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        },
-        {
-          "id": 1579431,
-          "descripcion": "Solicitud compartida",
-          "nombreFic": "11. AnexoII Participacion Compartida2027 Bogota.pdf",
-          "long": 55846,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        },
-        {
-          "id": 1579427,
-          "descripcion": "Solicitud individual",
-          "nombreFic": "11. AnexoI Participacion Individual 2027 Bogota.pdf",
-          "long": 55592,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-    },
-    {
-      "id": 1151468,
-      "organo": {
-        "nivel1": "ESTADO",
-        "nivel2": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-        "nivel3": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E."
-      },
-      "sedeElectronica": null,
-      "codigoBDNS": "949907",
-      "fechaRecepcion": "2026-12-18",
-      "instrumentos": [
-        {
-          "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-        }
-      ],
-      "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 12000,
-      "mrr": false,
-      "descripcion": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria_Asociación EUROPROPRE París del 16 al 18 de marzo de 2027.",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-        {
-          "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-        }
-      ],
-      "sectores": [
-        {
-          "descripcion": "Fabricación de material y equipo eléctrico",
-          "codigo": "27"
-        },
-        {
-          "descripcion": "Fabricación de otros productos minerales no metálicos",
-          "codigo": "23"
-        },
-        {
-          "descripcion": "Fabricación de productos de caucho y plásticos",
-          "codigo": "22"
-        },
-        {
-          "descripcion": "Fabricación de productos metálicos, excepto maquinaria y equipo",
-          "codigo": "25"
-        },
-        {
-          "descripcion": "Industria del papel",
-          "codigo": "17"
-        },
-        {
-          "descripcion": "Industria química",
-          "codigo": "20"
-        },
-        {
-          "descripcion": "Industria textil",
-          "codigo": "13"
-        }
-      ],
-      "regiones": [
-        {
-          "descripcion": "ES - ESPAÑA "
-        }
-      ],
-      "descripcionFinalidad": "Comercio, Turismo y Pymes",
-      "descripcionBasesReguladoras": "Procedimiento para la concesión de ayudas dinerarias sin contraprestación realizadas por la Entidad Pública Empresarial ICEX España Exportación e Inversiones, E.P.E.",
-      "urlBasesReguladoras": "https://www.icex.es/content/dam/icex/asset-generales/documentos/servicios/ayuda-y-financiacion/ayudas-icex/ayudas-a-entidades-colaboradoras-y-empresas/normativa/2025/normativa-concesion-ayudas-icex-empresas.pdf",
-      "sePublicaDiarioOficial": false,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-12-18",
-      "fechaFinSolicitud": "2027-02-11",
-      "textInicio": null,
-      "textFin": null,
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [],
-      "reglamento": {
-        "descripcion": "REG (UE) 2023/2831 de minimis, General",
-        "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [],
-      "documentos": [
-        {
-          "id": 1579404,
-          "descripcion": "Solicitud",
-          "nombreFic": "10. FICHA-FA EUROPROPRE 2027 FRANCIA.pdf",
-          "long": 135585,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        },
-        {
-          "id": 1579402,
-          "descripcion": "Documento de la convocatoria en español",
-          "nombreFic": "10. FA EUROPROPRE 2027 FRANCIA.pdf",
-          "long": 375709,
-          "datMod": "2026-12-18",
-          "datPublicacion": "2026-12-18"
-        }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública.",
+      "topic": "autonomos"
     }
   ]
 }

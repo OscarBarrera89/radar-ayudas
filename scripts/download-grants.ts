@@ -1,17 +1,37 @@
-/** Downloads 20 real grants that are open or about to open, and saves them in data/grants.json. */
+/** Downloads real grants by topic for someone in Alcalá de Guadaíra, into data/grants.json. */
 import { writeFile } from 'node:fs/promises';
-import { ANDALUSIA, NATIONAL, SMALL_BUSINESS, getGrant, searchGrants } from '../src/bdns/client.ts';
+import type { TopicId } from '../src/aids/types.ts';
 import {
-  coversAndalusia,
+  ANDALUSIA,
+  EDUCATION,
+  HOUSING,
+  INDIVIDUALS,
+  NATIONAL,
+  SMALL_BUSINESS,
+  getGrant,
+  searchGrants,
+} from '../src/bdns/client.ts';
+import {
+  coversAlcala,
+  isNearAlcala,
   isNominative,
-  isOpenOrUpcoming,
+  mayBeAvailable,
   mentionsSmallBusiness,
   removeRepeated,
 } from '../src/bdns/select.ts';
-import type { BdnsGrant, GrantsFile } from '../src/bdns/types.ts';
+import type { GrantsFile } from '../src/bdns/types.ts';
 
 /** How far back we look. A longer period finds more grants, but needs many more requests. */
 const DAYS_BACK = 90;
+/** Most grants we open per topic, to go easy on BDNS. */
+const MAX_OPENED = 25;
+const MAX_KEPT = 10;
+
+const SEARCHES: { topic: TopicId; filters: Record<string, string> }[] = [
+  { topic: 'vivienda', filters: { tiposBeneficiario: INDIVIDUALS, finalidad: HOUSING } },
+  { topic: 'estudios', filters: { tiposBeneficiario: INDIVIDUALS, finalidad: EDUCATION } },
+  { topic: 'autonomos', filters: { tiposBeneficiario: SMALL_BUSINESS } },
+];
 
 const now = new Date();
 const today = isoDay(now);
@@ -25,43 +45,43 @@ function bdnsDay(date: Date): string {
   return isoDay(date).split('-').reverse().join('/');
 }
 
-async function collect(
-  filters: Record<string, string>,
-  wanted: number,
-  already: BdnsGrant[] = [],
-): Promise<BdnsGrant[]> {
-  const found = await searchGrants({
-    pageSize: '1000',
-    tiposBeneficiario: SMALL_BUSINESS,
-    fechaDesde: bdnsDay(new Date(now.getTime() - DAYS_BACK * 86_400_000)),
-    fechaHasta: bdnsDay(now),
-    ...filters,
-  });
-  const candidates = removeRepeated([
-    ...already,
-    ...found.filter((g) => !isNominative(g.descripcion)),
-  ]).filter((g) => 'numeroConvocatoria' in g);
-  const ordered = [
-    ...candidates.filter((g) => mentionsSmallBusiness(g.descripcion)),
-    ...candidates.filter((g) => !mentionsSmallBusiness(g.descripcion)),
+const period = {
+  pageSize: '1000',
+  fechaDesde: bdnsDay(new Date(now.getTime() - DAYS_BACK * 86_400_000)),
+  fechaHasta: bdnsDay(now),
+};
+
+const grants: GrantsFile['grants'] = [];
+for (const { topic, filters } of SEARCHES) {
+  const found = [
+    ...(await searchGrants({ ...period, ...filters, regiones: ANDALUSIA })),
+    ...(await searchGrants({ ...period, ...filters, tipoAdministracion: NATIONAL })),
   ];
+  const candidates = removeRepeated(
+    found.filter((g) => isNearAlcala(g) && !isNominative(g.descripcion)),
+  );
+  // Sorting is stable, so inside each group the newest stay first.
+  candidates.sort(
+    (a, b) =>
+      Number(mentionsSmallBusiness(b.descripcion)) - Number(mentionsSmallBusiness(a.descripcion)),
+  );
 
-  const grants: BdnsGrant[] = [];
-  for (const { numeroConvocatoria } of ordered) {
-    if (grants.length === wanted) break;
+  let kept = 0;
+  for (const { numeroConvocatoria } of candidates.slice(0, MAX_OPENED)) {
+    if (kept === MAX_KEPT) break;
+    if (grants.some((g) => g.codigoBDNS === numeroConvocatoria)) continue;
     const grant = await getGrant(numeroConvocatoria);
-    if (isOpenOrUpcoming(grant, today) && coversAndalusia(grant)) grants.push(grant);
+    if (!mayBeAvailable(grant, today) || !coversAlcala(grant)) continue;
+    grants.push({ ...grant, topic });
+    kept++;
   }
-  return grants;
+  console.log(`${topic}: ${kept} of ${candidates.length} candidates`);
 }
-
-const andalusia = await collect({ regiones: ANDALUSIA }, 14);
-const national = await collect({ tipoAdministracion: NATIONAL }, 6, andalusia);
 
 const file: GrantsFile = {
   source: 'Origen de los datos: Intervención General de la Administración del Estado (BDNS)',
   downloadedAt: now.toISOString(),
-  grants: [...andalusia, ...national],
+  grants,
 };
 await writeFile(new URL('../data/grants.json', import.meta.url), JSON.stringify(file, null, 2) + '\n');
-console.log(`Saved ${file.grants.length} grants in data/grants.json`);
+console.log(`Saved ${grants.length} grants in data/grants.json`);

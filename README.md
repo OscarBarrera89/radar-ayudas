@@ -1,12 +1,12 @@
 # Radar de ayudas
 
-Pregunta con tus palabras qué ayudas y subvenciones públicas puedes pedir, y recibe una respuesta con enlaces a la fuente oficial.
+Elige un tema, pregunta con tus palabras y descubre qué ayudas públicas puedes pedir, con enlaces a la fuente oficial. No solo dinero: también pisos protegidos, tarjetas y descuentos.
 
-> «Tengo una peluquería en Sevilla. ¿Qué puedo pedir?»
+> «Tengo 29 años y busco piso de alquiler. ¿Qué puedo pedir?»
 
-**Estado:** recién empezado. Ya descarga ayudas reales y las enseña en una página. Todavía no responde preguntas.
+**Estado:** recién empezado. Ya enseña ayudas reales por temas en una página. Todavía no responde preguntas.
 
-La primera versión es para autónomos y pequeñas empresas de Andalucía. Usa los datos públicos de la Base de Datos Nacional de Subvenciones (BDNS).
+La primera versión se prueba en un municipio, Alcalá de Guadaíra (Sevilla). Usa la Base de Datos Nacional de Subvenciones (BDNS) y las webs oficiales de la Junta y de la empresa municipal de vivienda.
 
 ## Pruébalo
 
@@ -14,7 +14,7 @@ Necesitas Node 22.18 o posterior.
 
 ```
 npm install
-npm run download   # descarga 20 ayudas reales (medio minuto)
+npm run download   # descarga ayudas reales de la BDNS (medio minuto)
 npm run page       # crea demo/index.html; ábrelo en el navegador
 ```
 
