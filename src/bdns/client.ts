@@ -19,23 +19,20 @@ export const NATIONAL = 'C';
 const GAP_MS = 400;
 const MAX_ATTEMPTS = 4;
 
-async function getJson<T>(
-  path: string,
-  params: Record<string, string>,
-  attempt = 1,
-): Promise<T> {
-  const url = `${API}${path}?${new URLSearchParams({ vpd: 'GE', ...params })}`;
+async function request(url: string, attempt = 1): Promise<Response> {
   await sleep(GAP_MS);
-  const response = await fetch(url, {
-    headers: { accept: 'application/json' },
-    signal: AbortSignal.timeout(40_000),
-  });
+  const response = await fetch(url, { signal: AbortSignal.timeout(40_000) });
   if (response.status === 429 && attempt < MAX_ATTEMPTS) {
     const seconds = Number(response.headers.get('retry-after')) || 5 * attempt;
     await sleep(seconds * 1000);
-    return getJson(path, params, attempt + 1);
+    return request(url, attempt + 1);
   }
   if (!response.ok) throw new Error(`BDNS answered ${response.status} for ${url}`);
+  return response;
+}
+
+async function getJson<T>(path: string, params: Record<string, string>): Promise<T> {
+  const response = await request(`${API}${path}?${new URLSearchParams({ vpd: 'GE', ...params })}`);
   return (await response.json()) as T;
 }
 
@@ -50,6 +47,11 @@ export async function searchGrants(filters: Record<string, string>): Promise<Gra
 
 export function getGrant(id: string): Promise<BdnsGrant> {
   return getJson<BdnsGrant>('/convocatorias', { numConv: id });
+}
+
+export async function downloadDocument(documentId: number): Promise<Uint8Array> {
+  const response = await request(documentUrl(documentId));
+  return new Uint8Array(await response.arrayBuffer());
 }
 
 export function grantPageUrl(id: string): string {

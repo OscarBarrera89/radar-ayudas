@@ -1,4 +1,7 @@
 # Siguiente paso
 
-1. **Revisar y fusionar los PR abiertos** (10 min). Para ver la página: `npm run page` y abrir `demo/index.html`.
-2. **Tarea 4 (M, 1 h): que Claude lea los documentos oficiales** y los resuma con la forma de `data/aids.json`. Las nueve ayudas escritas a mano sirven para comparar. Hace falta una clave de la API de Claude en `.env`.
+**Terminar la tarea 4 (S, 20 min).**
+
+1. Crear una clave en https://platform.claude.com/keys/api-keys. Copiar `.env.example` a `.env` y pegarla ahí. Nunca en el chat ni en GitHub.
+2. `npm run explain`: explica cinco ayudas, por menos de un dólar.
+3. `npm run page` y comparar los resúmenes con el documento oficial.
